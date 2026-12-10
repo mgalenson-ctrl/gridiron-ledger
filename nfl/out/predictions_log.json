@@ -232644,6 +232644,21 @@
 "ats_home": true,
 "ou_pick": "Over",
 "total_line": 39.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.5398,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.3294,
+"p_stats": 0.5398,
+"spread_line": -4.5,
+"ml_home": 186.0,
+"ats_team": "NE",
+"ats_home": true,
+"ou_pick": "Over",
+"total_line": 39.5
 }
 ],
 "frozen": {
@@ -232660,12 +232675,12 @@
 "surface": "fieldturf",
 "div_game": 0,
 "early": {
-"p_home": 0.473,
-"p_away": 0.527,
+"p_home": 0.4722,
+"p_away": 0.5278,
 "pick": "MIN",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -232714,6 +232729,11 @@
 "logit": -0.0622
 },
 {
+"feature": "Cold vs visiting dome team",
+"key": "wx_cold_x_awaydome",
+"logit": -0.0412
+},
+{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": 0.0402
@@ -232724,9 +232744,14 @@
 "logit": -0.0334
 },
 {
-"feature": "Cold vs visiting dome team",
-"key": "wx_cold_x_awaydome",
-"logit": -0.02
+"feature": "Cold at kickoff (below 45\u00b0F)",
+"key": "wx_cold",
+"logit": 0.0322
+},
+{
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": -0.015
 },
 {
 "feature": "Penalties per game",
@@ -232734,19 +232759,9 @@
 "logit": -0.0139
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": -0.0121
-},
-{
-"feature": "Cold at kickoff (below 45\u00b0F)",
-"key": "wx_cold",
-"logit": 0.0117
-},
-{
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": -0.011
+"logit": -0.0107
 },
 {
 "feature": "Rush yards over expected per carry (Next Gen Stats)",
@@ -232791,7 +232806,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": 0.0019
+"logit": 0.0018
 },
 {
 "feature": "Home-field advantage",
@@ -232818,12 +232833,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.5074,
-"p_away": 0.4926,
+"p_home": 0.5398,
+"p_away": 0.4602,
 "pick": "NE",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -232842,6 +232857,11 @@
 "logit": -0.2113
 },
 {
+"feature": "Starters out/doubtful",
+"key": "d_inj_starters_out",
+"logit": 0.179
+},
+{
 "feature": "QB time to throw (Next Gen Stats)",
 "key": "d_ngs_ttt",
 "logit": 0.1344
@@ -232855,11 +232875,6 @@
 "feature": "Opponent-adjusted defensive EPA/play",
 "key": "d_adj_def_off_epa",
 "logit": -0.0892
-},
-{
-"feature": "Starters out/doubtful",
-"key": "d_inj_starters_out",
-"logit": 0.0877
 },
 {
 "feature": "Takeaways per game",
@@ -232887,19 +232902,24 @@
 "logit": -0.0312
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": -0.019
-},
-{
 "feature": "Cold vs visiting dome team",
 "key": "wx_cold_x_awaydome",
-"logit": -0.0146
+"logit": -0.0301
+},
+{
+"feature": "Cold at kickoff (below 45\u00b0F)",
+"key": "wx_cold",
+"logit": 0.0257
+},
+{
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": 0.0211
 },
 {
 "feature": "Wind at kickoff",
 "key": "wx_wind",
-"logit": -0.0116
+"logit": -0.0143
 },
 {
 "feature": "Receiver separation (Next Gen Stats)",
@@ -232909,12 +232929,7 @@
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": -0.0102
-},
-{
-"feature": "Cold at kickoff (below 45\u00b0F)",
-"key": "wx_cold",
-"logit": 0.0093
+"logit": -0.0098
 },
 {
 "feature": "QB completion % over expected",
@@ -232949,7 +232964,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": 0.0018
+"logit": 0.0017
 },
 {
 "feature": "Home-field advantage",
@@ -232995,13 +233010,13 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 41.666666666666664,
-"wind_mph": 4.466666666666667,
-"gust_mph": 13.9,
-"pop_pct": 11,
+"temp_f": 38.63333333333333,
+"wind_mph": 4.3,
+"gust_mph": 10.3,
+"pop_pct": 2,
 "valid_for": "2026-12-11T01:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
@@ -233013,25 +233028,25 @@
 "adjusted": false
 },
 "market": {
-"home_moneyline": 188.0,
-"away_moneyline": -226.0,
-"p_home_devig": 0.3337,
+"home_moneyline": 186.0,
+"away_moneyline": -224.0,
+"p_home_devig": 0.3359,
 "spread_line": -4.5,
 "total_line": 39.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": -4.5,
 "cur_spread_home": 4.5,
 "open_p_home": 0.6636,
-"cur_p_home": 0.3337,
+"cur_p_home": 0.3359,
 "open_ml": [
 -225.0,
 185.0
 ],
 "cur_ml": [
-188.0,
--226.0
+186.0,
+-224.0
 ],
 "total_open": 43.5,
 "total": 39.5,
@@ -233129,12 +233144,83 @@
 "ml_away": -226.0,
 "total": 39.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": 4.5,
+"ml_home": 186.0,
+"ml_away": -224.0,
+"total": 39.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "MIN",
+"name": "Myles Price",
+"pos": "WR",
+"status": "Out",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "MIN",
+"name": "Isaiah Rodgers",
+"pos": "CB",
+"status": "Out",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NE",
+"name": "Christian Barmore",
+"pos": "DT",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NE",
+"name": "Carlton Davis III",
+"pos": "CB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NE",
+"name": "Christian Elliss",
+"pos": "LB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NE",
+"name": "Marcus Jones",
+"pos": "CB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NE",
+"name": "Drake Maye",
+"pos": "QB",
+"status": "Out",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": false
+},
 {
 "team": "MIN",
 "name": "Myles Price",
@@ -233160,7 +233246,7 @@
 "status": "Out",
 "prev": "Questionable",
 "seen": "2026-12-08T22:35:42+00:00",
-"starter": true
+"starter": false
 },
 {
 "team": "MIN",
@@ -233178,69 +233264,6 @@
 "status": "Questionable",
 "prev": "Out",
 "seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "NE",
-"name": "Christian Barmore",
-"pos": "DT",
-"status": "Questionable",
-"prev": "Cleared",
-"seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "NE",
-"name": "Carlton Davis III",
-"pos": "CB",
-"status": "Questionable",
-"prev": "Cleared",
-"seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "NE",
-"name": "Morgan Moses",
-"pos": "OT",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "MIN",
-"name": "Joe Huber",
-"pos": "G",
-"status": "Questionable",
-"prev": "Cleared",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "MIN",
-"name": "Isaiah Rodgers",
-"pos": "CB",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "MIN",
-"name": "Blake Cashman",
-"pos": "LB",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "NE",
-"name": "Carlton Davis III",
-"pos": "CB",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-08T00:42:55+00:00",
 "starter": true
 }
 ],
@@ -233295,8 +233318,8 @@
 "ngs_yacoe": 0.15966598556127437,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 4.0,
-"inj_names_out": "",
+"inj_starters_q": 0.0,
+"inj_names_out": "Drake Maye (QB, out); A.J. Brown (WR, injured reserve); TreVeyon Henderson (RB, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -233351,9 +233374,9 @@
 "ngs_sep": 3.0170781281324204,
 "ngs_yacoe": 0.19415807592668125,
 "inj_available": 1.0,
-"inj_starters_out": 1.0,
-"inj_starters_q": 3.0,
-"inj_names_out": "Andrew Van Ginkel (LB, out, starter)",
+"inj_starters_out": 2.0,
+"inj_starters_q": 1.0,
+"inj_names_out": "Isaiah Rodgers (CB, out, starter); Myles Price (WR, out, starter); Andrew Van Ginkel (LB, out)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -233362,12 +233385,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.5074,
-"p_away": 0.4926,
+"p_home": 0.5398,
+"p_away": 0.4602,
 "pick": "NE",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -233386,6 +233409,11 @@
 "logit": -0.2113
 },
 {
+"feature": "Starters out/doubtful",
+"key": "d_inj_starters_out",
+"logit": 0.179
+},
+{
 "feature": "QB time to throw (Next Gen Stats)",
 "key": "d_ngs_ttt",
 "logit": 0.1344
@@ -233399,11 +233427,6 @@
 "feature": "Opponent-adjusted defensive EPA/play",
 "key": "d_adj_def_off_epa",
 "logit": -0.0892
-},
-{
-"feature": "Starters out/doubtful",
-"key": "d_inj_starters_out",
-"logit": 0.0877
 },
 {
 "feature": "Takeaways per game",
@@ -233431,19 +233454,24 @@
 "logit": -0.0312
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": -0.019
-},
-{
 "feature": "Cold vs visiting dome team",
 "key": "wx_cold_x_awaydome",
-"logit": -0.0146
+"logit": -0.0301
+},
+{
+"feature": "Cold at kickoff (below 45\u00b0F)",
+"key": "wx_cold",
+"logit": 0.0257
+},
+{
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": 0.0211
 },
 {
 "feature": "Wind at kickoff",
 "key": "wx_wind",
-"logit": -0.0116
+"logit": -0.0143
 },
 {
 "feature": "Receiver separation (Next Gen Stats)",
@@ -233453,12 +233481,7 @@
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": -0.0102
-},
-{
-"feature": "Cold at kickoff (below 45\u00b0F)",
-"key": "wx_cold",
-"logit": 0.0093
+"logit": -0.0098
 },
 {
 "feature": "QB completion % over expected",
@@ -233493,7 +233516,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": 0.0018
+"logit": 0.0017
 },
 {
 "feature": "Home-field advantage",
@@ -233539,18 +233562,18 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.3282,
-"p_away": 0.6718,
+"p_home": 0.3294,
+"p_away": 0.6706,
 "pick": "MIN",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": -0.5093
+"logit": -0.5039
 },
 {
 "feature": "Betting market point spread",
@@ -233575,18 +233598,18 @@
 ]
 },
 "latest": {
-"p_home": 0.3282,
-"p_away": 0.6718,
+"p_home": 0.3294,
+"p_away": 0.6706,
 "pick": "MIN",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": -0.5093
+"logit": -0.5039
 },
 {
 "feature": "Betting market point spread",
@@ -233619,21 +233642,21 @@
 "value": {
 "moneyline": {
 "pick": "MIN",
-"odds": -226.0,
-"p": 0.6718,
-"break_even": 0.6933,
-"edge": -0.0215,
-"ev_per_100": -3.1
+"odds": -224.0,
+"p": 0.6706,
+"break_even": 0.6914,
+"edge": -0.0208,
+"ev_per_100": -3.0
 },
 "spread": {
 "pick": "NE",
 "line": 4.5,
-"odds": -101.0,
+"odds": -104.0,
 "odds_assumed": false,
 "p": 0.503,
-"break_even": 0.5025,
-"edge": 0.0005,
-"ev_per_100": 0.1
+"break_even": 0.5098,
+"edge": -0.0068,
+"ev_per_100": -1.3
 },
 "alt": [
 {
@@ -233689,12 +233712,12 @@
 "pick": "Over",
 "line": 39.5,
 "proj": 40.3,
-"odds": -107.0,
+"odds": -112.0,
 "odds_assumed": false,
 "p": 0.5045,
-"break_even": 0.5169,
-"edge": -0.0124,
-"ev_per_100": -2.4,
+"break_even": 0.5283,
+"edge": -0.0238,
+"ev_per_100": -4.5,
 "range80": [
 25,
 58
@@ -233935,6 +233958,21 @@
 "ats_home": true,
 "ou_pick": "Under",
 "total_line": 43.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.638,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.5846,
+"p_stats": 0.638,
+"spread_line": 2.5,
+"ml_home": -139.0,
+"ats_team": "BAL",
+"ats_home": true,
+"ou_pick": "Under",
+"total_line": 43.5
 }
 ],
 "frozen": {
@@ -233954,9 +233992,9 @@
 "p_home": 0.6336,
 "p_away": 0.3664,
 "pick": "BAL",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -234109,12 +234147,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.6287,
-"p_away": 0.3713,
+"p_home": 0.638,
+"p_away": 0.362,
 "pick": "BAL",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -234171,11 +234209,6 @@
 "feature": "Giveaways per game",
 "key": "d_to_per_game",
 "logit": -0.0436
-},
-{
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": -0.0391
 },
 {
 "feature": "Wind \u00d7 long field-goal edge",
@@ -234248,6 +234281,11 @@
 "logit": -0.0012
 },
 {
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": 0.0011
+},
+{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": 0.0009
@@ -234286,13 +234324,13 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 52.76666666666667,
+"temp_f": 55.76666666666667,
 "wind_mph": 9.033333333333333,
-"gust_mph": 17.0,
+"gust_mph": 19.7,
 "pop_pct": 1,
 "valid_for": "2026-12-13T18:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
@@ -234304,25 +234342,25 @@
 "adjusted": false
 },
 "market": {
-"home_moneyline": -137.0,
-"away_moneyline": 116.0,
-"p_home_devig": 0.5553,
+"home_moneyline": -139.0,
+"away_moneyline": 117.0,
+"p_home_devig": 0.5579,
 "spread_line": 2.5,
 "total_line": 43.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": -6.0,
 "cur_spread_home": -2.5,
 "open_p_home": 0.6958,
-"cur_p_home": 0.5553,
+"cur_p_home": 0.5579,
 "open_ml": [
 -265.0,
 215.0
 ],
 "cur_ml": [
--137.0,
-116.0
+-139.0,
+117.0
 ],
 "total_open": 48.5,
 "total": 43.5,
@@ -234388,12 +234426,56 @@
 "ml_away": 116.0,
 "total": 43.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": -2.5,
+"ml_home": -139.0,
+"ml_away": 117.0,
+"total": 43.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "TB",
+"name": "Calijah Kancey",
+"pos": "DT",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "TB",
+"name": "Cody Mauch",
+"pos": "G",
+"status": "Questionable",
+"prev": null,
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "BAL",
+"name": "Trey Hendrickson",
+"pos": "LB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "BAL",
+"name": "Olaivavega Ioane",
+"pos": "G",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
 {
 "team": "TB",
 "name": "Antoine Winfield Jr.",
@@ -234429,42 +234511,6 @@
 "prev": "Out",
 "seen": "2026-12-08T22:35:42+00:00",
 "starter": true
-},
-{
-"team": "TB",
-"name": "Billy Schrauth",
-"pos": "G",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
-},
-{
-"team": "TB",
-"name": "Easton Stick",
-"pos": "QB",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
-},
-{
-"team": "TB",
-"name": "Elijah Roberts",
-"pos": "DE",
-"status": "Out",
-"prev": null,
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
-},
-{
-"team": "TB",
-"name": "JJ Roberts",
-"pos": "S",
-"status": "Out",
-"prev": null,
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
 }
 ],
 "baseline_only": false
@@ -234519,7 +234565,7 @@
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
 "inj_starters_q": 3.0,
-"inj_names_out": "Tyler Loop (PK, injured reserve); Lamar Jackson (QB, injured reserve)",
+"inj_names_out": "Tyler Loop (PK, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -234575,8 +234621,8 @@
 "ngs_yacoe": 0.6334895777201559,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 1.0,
-"inj_names_out": "Kenny Gainwell (RB, injured reserve); Benjamin Morrison (CB, injured reserve)",
+"inj_starters_q": 3.0,
+"inj_names_out": "Kenny Gainwell (RB, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -234585,12 +234631,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.6287,
-"p_away": 0.3713,
+"p_home": 0.638,
+"p_away": 0.362,
 "pick": "BAL",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -234647,11 +234693,6 @@
 "feature": "Giveaways per game",
 "key": "d_to_per_game",
 "logit": -0.0436
-},
-{
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": -0.0391
 },
 {
 "feature": "Wind \u00d7 long field-goal edge",
@@ -234724,6 +234765,11 @@
 "logit": -0.0012
 },
 {
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": 0.0011
+},
+{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": 0.0009
@@ -234762,12 +234808,12 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.5832,
-"p_away": 0.4168,
+"p_home": 0.5846,
+"p_away": 0.4154,
 "pick": "BAL",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -234786,24 +234832,24 @@
 "logit": -0.0074
 },
 {
+"feature": "Betting market win probability (moneyline)",
+"key": "mkt_logit",
+"logit": 0.006
+},
+{
 "feature": "Home-field advantage",
 "key": "home_adv",
 "logit": -0.0039
-},
-{
-"feature": "Betting market win probability (moneyline)",
-"key": "mkt_logit",
-"logit": 0.0
 }
 ]
 },
 "latest": {
-"p_home": 0.5832,
-"p_away": 0.4168,
+"p_home": 0.5846,
+"p_away": 0.4154,
 "pick": "BAL",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -234822,14 +234868,14 @@
 "logit": -0.0074
 },
 {
+"feature": "Betting market win probability (moneyline)",
+"key": "mkt_logit",
+"logit": 0.006
+},
+{
 "feature": "Home-field advantage",
 "key": "home_adv",
 "logit": -0.0039
-},
-{
-"feature": "Betting market win probability (moneyline)",
-"key": "mkt_logit",
-"logit": 0.0
 }
 ]
 },
@@ -234842,11 +234888,11 @@
 "value": {
 "moneyline": {
 "pick": "BAL",
-"odds": -137.0,
-"p": 0.5832,
-"break_even": 0.5781,
-"edge": 0.0051,
-"ev_per_100": 0.9
+"odds": -139.0,
+"p": 0.5846,
+"break_even": 0.5816,
+"edge": 0.003,
+"ev_per_100": 0.5
 },
 "spread": {
 "pick": "BAL",
@@ -235158,6 +235204,21 @@
 "ats_home": true,
 "ou_pick": "Under",
 "total_line": 45.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.6582,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.6951,
+"p_stats": 0.6582,
+"spread_line": 5.5,
+"ml_home": -246.0,
+"ats_team": "CAR",
+"ats_home": true,
+"ou_pick": "Under",
+"total_line": 45.5
 }
 ],
 "frozen": {
@@ -235174,12 +235235,12 @@
 "surface": "grass",
 "div_game": 1,
 "early": {
-"p_home": 0.6684,
-"p_away": 0.3316,
+"p_home": 0.6629,
+"p_away": 0.3371,
 "pick": "CAR",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -235243,11 +235304,6 @@
 "logit": 0.0318
 },
 {
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0292
-},
-{
 "feature": "QB sack rate",
 "key": "d_qb_sack_rate",
 "logit": -0.0267
@@ -235256,6 +235312,11 @@
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": 0.0257
+},
+{
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0217
 },
 {
 "feature": "QB completion % over expected",
@@ -235273,19 +235334,14 @@
 "logit": -0.0181
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0175
+"feature": "Receiver separation (Next Gen Stats)",
+"key": "d_ngs_sep",
+"logit": -0.0157
 },
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": 0.0164
-},
-{
-"feature": "Receiver separation (Next Gen Stats)",
-"key": "d_ngs_sep",
-"logit": -0.0157
+"logit": 0.0119
 },
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
@@ -235296,6 +235352,11 @@
 "feature": "Field-goal accuracy 40+ yds",
 "key": "d_fg_long_rate",
 "logit": 0.0104
+},
+{
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": -0.0103
 },
 {
 "feature": "Rush yards over expected per carry (Next Gen Stats)",
@@ -235332,24 +235393,14 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.7475,
-"p_away": 0.2525,
+"p_home": 0.6582,
+"p_away": 0.3418,
 "pick": "CAR",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
-{
-"feature": "QB listed out",
-"key": "d_inj_qb_out",
-"logit": 0.2042
-},
-{
-"feature": "Starters out/doubtful",
-"key": "d_inj_starters_out",
-"logit": 0.179
-},
 {
 "feature": "QB EPA per dropback (trailing ~400 dropbacks)",
 "key": "d_qb_epa",
@@ -235411,11 +235462,6 @@
 "logit": 0.0289
 },
 {
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0277
-},
-{
 "feature": "Pass protection vs pass rush",
 "key": "d_pp_vs_rush",
 "logit": 0.0275
@@ -235426,9 +235472,9 @@
 "logit": -0.0254
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0211
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0206
 },
 {
 "feature": "Receiver separation (Next Gen Stats)",
@@ -235441,11 +235487,6 @@
 "logit": 0.0177
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0167
-},
-{
 "feature": "QB completion % over expected",
 "key": "d_qb_cpoe",
 "logit": 0.0155
@@ -235453,12 +235494,17 @@
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": 0.0152
+"logit": 0.011
 },
 {
 "feature": "Field-goal accuracy 40+ yds",
 "key": "d_fg_long_rate",
 "logit": 0.0104
+},
+{
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": -0.0099
 },
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
@@ -235469,6 +235515,11 @@
 "feature": "Penalties per game",
 "key": "d_pen_per_game",
 "logit": -0.0073
+},
+{
+"feature": "Starters out/doubtful",
+"key": "d_inj_starters_out",
+"logit": -0.0036
 },
 {
 "feature": "Cold vs visiting dome team",
@@ -235486,6 +235537,11 @@
 "logit": -0.0015
 },
 {
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": 0.0011
+},
+{
 "feature": "QB change from last game",
 "key": "d_qb_change",
 "logit": 0.0008
@@ -235493,6 +235549,11 @@
 {
 "feature": "Rush yards over expected per carry (Next Gen Stats)",
 "key": "d_ngs_ryoe",
+"logit": 0.0004
+},
+{
+"feature": "QB listed out",
+"key": "d_inj_qb_out",
 "logit": 0.0004
 },
 {
@@ -235509,43 +235570,43 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 54.36666666666667,
-"wind_mph": 6.166666666666667,
-"gust_mph": 10.7,
-"pop_pct": 32,
+"temp_f": 56.5,
+"wind_mph": 4.566666666666666,
+"gust_mph": 9.6,
+"pop_pct": 46,
 "valid_for": "2026-12-13T18:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
-"margin": 6.3,
-"total": 45.2,
+"margin": 6.1,
+"total": 45.5,
 "home": 26,
-"away": 19,
+"away": 20,
 "adjusted": false
 },
 "market": {
-"home_moneyline": -255.0,
-"away_moneyline": 210.0,
-"p_home_devig": 0.6901,
+"home_moneyline": -246.0,
+"away_moneyline": 203.0,
+"p_home_devig": 0.683,
 "spread_line": 5.5,
 "total_line": 45.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": -2.5,
 "cur_spread_home": -5.5,
 "open_p_home": 0.5635,
-"cur_p_home": 0.6901,
+"cur_p_home": 0.683,
 "open_ml": [
 -142.0,
 120.0
 ],
 "cur_ml": [
--255.0,
-210.0
+-246.0,
+203.0
 ],
 "total_open": 43.5,
 "total": 45.5,
@@ -235553,7 +235614,7 @@
 "flags": [
 "Spread moved 3 pts toward CAR",
 "Crossed the key number 3",
-"Win odds shifted 13 pts toward CAR"
+"Win odds shifted 12 pts toward CAR"
 ],
 "moves": [
 {
@@ -235635,12 +235696,83 @@
 "ml_away": 210.0,
 "total": 45.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": -5.5,
+"ml_home": -246.0,
+"ml_away": 203.0,
+"total": 45.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "NO",
+"name": "Barion Brown",
+"pos": "WR",
+"status": "Cleared",
+"prev": "Doubtful",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NO",
+"name": "David Edwards",
+"pos": "G",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NO",
+"name": "Tyler Shough",
+"pos": "QB",
+"status": "Cleared",
+"prev": "Out",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NO",
+"name": "Charlie Smyth",
+"pos": "PK",
+"status": "Questionable",
+"prev": null,
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "CAR",
+"name": "Damien Lewis",
+"pos": "G",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "CAR",
+"name": "Patrick Jones II",
+"pos": "LB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "CAR",
+"name": "Robert Hunt",
+"pos": "G",
+"status": "Questionable",
+"prev": null,
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
 {
 "team": "NO",
 "name": "Martin Emerson Jr.",
@@ -235676,78 +235808,6 @@
 "prev": "Cleared",
 "seen": "2026-12-08T00:42:55+00:00",
 "starter": true
-},
-{
-"team": "CAR",
-"name": "Monroe Freeling",
-"pos": "OT",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": true
-},
-{
-"team": "CAR",
-"name": "Haynes King",
-"pos": "QB",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "CAR",
-"name": "Ja'Tavion Sanders",
-"pos": "TE",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "CAR",
-"name": "TeRah Edwards",
-"pos": "DT",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "CAR",
-"name": "Sam Hecht",
-"pos": "C",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "CAR",
-"name": "Bobby Okereke",
-"pos": "LB",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": true
-},
-{
-"team": "CAR",
-"name": "Rasheed Walker",
-"pos": "OT",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": true
-},
-{
-"team": "CAR",
-"name": "Aaron Hall",
-"pos": "DT",
-"status": "Out",
-"prev": null,
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
 }
 ],
 "baseline_only": false
@@ -235801,8 +235861,8 @@
 "ngs_yacoe": 0.7690307290341781,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 0.0,
-"inj_names_out": "Xavier Legette (WR, injured reserve); Jaycee Horn (CB, injured reserve)",
+"inj_starters_q": 3.0,
+"inj_names_out": "Jaycee Horn (CB, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -235857,9 +235917,9 @@
 "ngs_sep": 2.997084543382949,
 "ngs_yacoe": -0.024898915451954877,
 "inj_available": 1.0,
-"inj_starters_out": 2.0,
-"inj_starters_q": 1.0,
-"inj_names_out": "Barion Brown (WR, doubtful, starter); Tyler Shough (QB, out, starter)",
+"inj_starters_out": 0.0,
+"inj_starters_q": 3.0,
+"inj_names_out": "",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -235870,24 +235930,14 @@
 "NO: nflverse projected starter Spencer Rattler differs from latest depth chart (Tyler Shough); treat QB as uncertain"
 ],
 "stats": {
-"p_home": 0.7475,
-"p_away": 0.2525,
+"p_home": 0.6582,
+"p_away": 0.3418,
 "pick": "CAR",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
-{
-"feature": "QB listed out",
-"key": "d_inj_qb_out",
-"logit": 0.2042
-},
-{
-"feature": "Starters out/doubtful",
-"key": "d_inj_starters_out",
-"logit": 0.179
-},
 {
 "feature": "QB EPA per dropback (trailing ~400 dropbacks)",
 "key": "d_qb_epa",
@@ -235949,11 +235999,6 @@
 "logit": 0.0289
 },
 {
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0277
-},
-{
 "feature": "Pass protection vs pass rush",
 "key": "d_pp_vs_rush",
 "logit": 0.0275
@@ -235964,9 +236009,9 @@
 "logit": -0.0254
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0211
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0206
 },
 {
 "feature": "Receiver separation (Next Gen Stats)",
@@ -235979,11 +236024,6 @@
 "logit": 0.0177
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0167
-},
-{
 "feature": "QB completion % over expected",
 "key": "d_qb_cpoe",
 "logit": 0.0155
@@ -235991,12 +236031,17 @@
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": 0.0152
+"logit": 0.011
 },
 {
 "feature": "Field-goal accuracy 40+ yds",
 "key": "d_fg_long_rate",
 "logit": 0.0104
+},
+{
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": -0.0099
 },
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
@@ -236007,6 +236052,11 @@
 "feature": "Penalties per game",
 "key": "d_pen_per_game",
 "logit": -0.0073
+},
+{
+"feature": "Starters out/doubtful",
+"key": "d_inj_starters_out",
+"logit": -0.0036
 },
 {
 "feature": "Cold vs visiting dome team",
@@ -236024,6 +236074,11 @@
 "logit": -0.0015
 },
 {
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": 0.0011
+},
+{
 "feature": "QB change from last game",
 "key": "d_qb_change",
 "logit": 0.0008
@@ -236031,6 +236086,11 @@
 {
 "feature": "Rush yards over expected per carry (Next Gen Stats)",
 "key": "d_ngs_ryoe",
+"logit": 0.0004
+},
+{
+"feature": "QB listed out",
+"key": "d_inj_qb_out",
 "logit": 0.0004
 },
 {
@@ -236047,23 +236107,23 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.699,
-"p_away": 0.301,
+"p_home": 0.6951,
+"p_away": 0.3049,
 "pick": "CAR",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
-{
-"feature": "Betting market win probability (moneyline)",
-"key": "mkt_logit",
-"logit": 0.3226
-},
 {
 "feature": "Betting market point spread",
 "key": "mkt_spread",
 "logit": 0.3126
+},
+{
+"feature": "Betting market win probability (moneyline)",
+"key": "mkt_logit",
+"logit": 0.3041
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -236083,23 +236143,23 @@
 ]
 },
 "latest": {
-"p_home": 0.699,
-"p_away": 0.301,
+"p_home": 0.6951,
+"p_away": 0.3049,
 "pick": "CAR",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
-{
-"feature": "Betting market win probability (moneyline)",
-"key": "mkt_logit",
-"logit": 0.3226
-},
 {
 "feature": "Betting market point spread",
 "key": "mkt_spread",
 "logit": 0.3126
+},
+{
+"feature": "Betting market win probability (moneyline)",
+"key": "mkt_logit",
+"logit": 0.3041
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -236122,127 +236182,127 @@
 "ats": {
 "team": "CAR",
 "line": -5.5,
-"edge": 0.8
+"edge": 0.6
 },
 "value": {
 "moneyline": {
 "pick": "CAR",
-"odds": -255.0,
-"p": 0.699,
-"break_even": 0.7183,
-"edge": -0.0193,
-"ev_per_100": -2.7
+"odds": -246.0,
+"p": 0.6951,
+"break_even": 0.711,
+"edge": -0.0159,
+"ev_per_100": -2.2
 },
 "spread": {
 "pick": "CAR",
 "line": -5.5,
-"odds": -111.0,
+"odds": -108.0,
 "odds_assumed": false,
-"p": 0.5368,
-"break_even": 0.5261,
-"edge": 0.0107,
-"ev_per_100": 2.0
+"p": 0.5248,
+"break_even": 0.5192,
+"edge": 0.0055,
+"ev_per_100": 1.1
 },
 "alt": [
 {
 "team": "CAR",
 "line": -15.5,
-"p": 0.217,
-"fair_odds": 361
+"p": 0.2125,
+"fair_odds": 371
 },
 {
 "team": "CAR",
 "line": -12.5,
-"p": 0.2958,
-"fair_odds": 238
+"p": 0.2875,
+"fair_odds": 248
 },
 {
 "team": "CAR",
 "line": -9.0,
-"p": 0.3887,
-"fair_odds": 157
+"p": 0.3824,
+"fair_odds": 162
 },
 {
 "team": "CAR",
 "line": -8.5,
-"p": 0.4084,
-"fair_odds": 145
+"p": 0.4009,
+"fair_odds": 149
 },
 {
 "team": "CAR",
 "line": -2.5,
-"p": 0.6434,
-"fair_odds": -180
+"p": 0.6351,
+"fair_odds": -174
 },
 {
 "team": "CAR",
 "line": -2.0,
-"p": 0.668,
-"fair_odds": -201
+"p": 0.6604,
+"fair_odds": -194
 },
 {
 "team": "CAR",
 "line": 1.5,
-"p": 0.768,
-"fair_odds": -331
+"p": 0.7613,
+"fair_odds": -319
 },
 {
 "team": "CAR",
 "line": 4.5,
-"p": 0.8303,
-"fair_odds": -489
+"p": 0.8273,
+"fair_odds": -479
 }
 ],
 "total": {
 "pick": "Under",
 "line": 45.5,
-"proj": 45.2,
-"odds": 100.0,
+"proj": 45.5,
+"odds": -106.0,
 "odds_assumed": false,
-"p": 0.5293,
-"break_even": 0.5,
-"edge": 0.0293,
-"ev_per_100": 5.9,
+"p": 0.5233,
+"break_even": 0.5146,
+"edge": 0.0087,
+"ev_per_100": 1.7,
 "range80": [
-29,
-63
+30,
+64
 ],
 "alt": [
 {
 "line": 35.5,
-"over": 0.768,
-"fair_over": -331,
-"fair_under": 331
+"over": 0.777,
+"fair_over": -348,
+"fair_under": 348
 },
 {
 "line": 38.5,
-"over": 0.6779,
-"fair_over": -210,
-"fair_under": 210
+"over": 0.6907,
+"fair_over": -223,
+"fair_under": 223
 },
 {
 "line": 42.5,
-"over": 0.5638,
-"fair_over": -129,
-"fair_under": 129
+"over": 0.5721,
+"fair_over": -134,
+"fair_under": 134
 },
 {
 "line": 48.5,
-"over": 0.3701,
-"fair_over": 170,
-"fair_under": -170
+"over": 0.3791,
+"fair_over": 164,
+"fair_under": -164
 },
 {
 "line": 52.5,
-"over": 0.2703,
-"fair_over": 270,
-"fair_under": -270
+"over": 0.2748,
+"fair_over": 264,
+"fair_under": -264
 },
 {
 "line": 55.5,
-"over": 0.2125,
-"fair_over": 371,
-"fair_under": -371
+"over": 0.2177,
+"fair_over": 359,
+"fair_under": -359
 }
 ]
 }
@@ -236250,7 +236310,7 @@
 "ou": {
 "pick": "Under",
 "line": 45.5,
-"proj": 45.2
+"proj": 45.5
 }
 }
 },
@@ -236443,6 +236503,21 @@
 "ats_home": true,
 "ou_pick": "Over",
 "total_line": 47.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.4466,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.4408,
+"p_stats": 0.4466,
+"spread_line": -2.5,
+"ml_home": 122.0,
+"ats_team": "CIN",
+"ats_home": true,
+"ou_pick": "Over",
+"total_line": 46.5
 }
 ],
 "frozen": {
@@ -236459,12 +236534,12 @@
 "surface": "fieldturf",
 "div_game": 0,
 "early": {
-"p_home": 0.4646,
-"p_away": 0.5354,
+"p_home": 0.4599,
+"p_away": 0.5401,
 "pick": "KC",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -236508,24 +236583,19 @@
 "logit": -0.0738
 },
 {
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0698
-},
-{
 "feature": "Pass protection vs pass rush",
 "key": "d_pp_vs_rush",
 "logit": -0.0664
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0644
-},
-{
 "feature": "QB completion % over expected",
 "key": "d_qb_cpoe",
 "logit": 0.0612
+},
+{
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0599
 },
 {
 "feature": "Receiver separation (Next Gen Stats)",
@@ -236535,12 +236605,17 @@
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": 0.0547
+"logit": 0.0467
 },
 {
 "feature": "QB EPA per dropback (trailing ~400 dropbacks)",
 "key": "d_qb_epa",
 "logit": 0.0453
+},
+{
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0424
 },
 {
 "feature": "Giveaways per game",
@@ -236565,7 +236640,7 @@
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
 "key": "wx_cold",
-"logit": -0.0109
+"logit": -0.0097
 },
 {
 "feature": "Cold vs visiting dome team",
@@ -236617,12 +236692,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.461,
-"p_away": 0.539,
+"p_home": 0.4466,
+"p_away": 0.5534,
 "pick": "KC",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -236666,19 +236741,9 @@
 "logit": -0.0703
 },
 {
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0663
-},
-{
 "feature": "Receiver separation (Next Gen Stats)",
 "key": "d_ngs_sep",
 "logit": -0.066
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0616
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -236686,14 +236751,19 @@
 "logit": -0.0575
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0504
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0569
 },
 {
 "feature": "QB completion % over expected",
 "key": "d_qb_cpoe",
 "logit": 0.0454
+},
+{
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.0431
 },
 {
 "feature": "Giveaways per game",
@@ -236706,9 +236776,14 @@
 "logit": 0.041
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0405
+},
+{
 "feature": "Starters questionable",
 "key": "d_inj_starters_q",
-"logit": 0.0211
+"logit": -0.019
 },
 {
 "feature": "Field-goal accuracy 40+ yds",
@@ -236728,7 +236803,7 @@
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
 "key": "wx_cold",
-"logit": -0.0086
+"logit": -0.0077
 },
 {
 "feature": "Starters out/doubtful",
@@ -236794,46 +236869,46 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 53.23333333333333,
-"wind_mph": 8.866666666666667,
-"gust_mph": 23.3,
-"pop_pct": 79,
+"temp_f": 44.833333333333336,
+"wind_mph": 7.599999999999999,
+"gust_mph": 30.6,
+"pop_pct": 69,
 "valid_for": "2026-12-13T18:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
 "margin": -1.6,
-"total": 49.3,
+"total": 48.8,
 "home": 24,
 "away": 25,
 "adjusted": false
 },
 "market": {
-"home_moneyline": 121.0,
-"away_moneyline": -143.0,
-"p_home_devig": 0.4347,
+"home_moneyline": 122.0,
+"away_moneyline": -144.0,
+"p_home_devig": 0.4329,
 "spread_line": -2.5,
-"total_line": 47.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"total_line": 46.5,
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": -1.5,
 "cur_spread_home": 2.5,
 "open_p_home": 0.5108,
-"cur_p_home": 0.4347,
+"cur_p_home": 0.4329,
 "open_ml": [
 -115.0,
 -105.0
 ],
 "cur_ml": [
-121.0,
--143.0
+122.0,
+-144.0
 ],
 "total_open": 48.5,
-"total": 47.5,
+"total": 46.5,
 "provider": "Draft Kings",
 "flags": [
 "Spread moved 4 pts toward KC",
@@ -236904,12 +236979,38 @@
 "ml_away": -143.0,
 "total": 47.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": 2.5,
+"ml_home": 122.0,
+"ml_away": -144.0,
+"total": 46.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "KC",
+"name": "Trey Smith",
+"pos": "G",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "CIN",
+"name": "Joe Burrow",
+"pos": "QB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
 {
 "team": "KC",
 "name": "Jaylon Moore",
@@ -236981,42 +237082,6 @@
 "prev": "Cleared",
 "seen": "2026-12-08T00:42:55+00:00",
 "starter": true
-},
-{
-"team": "CIN",
-"name": "Tee Higgins",
-"pos": "WR",
-"status": "Out",
-"prev": "Questionable",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
-},
-{
-"team": "CIN",
-"name": "Landon Robinson",
-"pos": "DT",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
-},
-{
-"team": "CIN",
-"name": "Connor Lew",
-"pos": "C",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
-},
-{
-"team": "CIN",
-"name": "Jalen Davis",
-"pos": "CB",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
 }
 ],
 "baseline_only": false
@@ -237070,7 +237135,7 @@
 "ngs_yacoe": 0.9797854470703138,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 1.0,
+"inj_starters_q": 2.0,
 "inj_names_out": "",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
@@ -237127,8 +237192,8 @@
 "ngs_yacoe": 0.29714700432340196,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 2.0,
-"inj_names_out": "",
+"inj_starters_q": 1.0,
+"inj_names_out": "L'Jarius Sneed (CB, injured reserve); Tyquan Thornton (WR, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -237137,12 +237202,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.461,
-"p_away": 0.539,
+"p_home": 0.4466,
+"p_away": 0.5534,
 "pick": "KC",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -237186,19 +237251,9 @@
 "logit": -0.0703
 },
 {
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0663
-},
-{
 "feature": "Receiver separation (Next Gen Stats)",
 "key": "d_ngs_sep",
 "logit": -0.066
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0616
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -237206,14 +237261,19 @@
 "logit": -0.0575
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0504
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0569
 },
 {
 "feature": "QB completion % over expected",
 "key": "d_qb_cpoe",
 "logit": 0.0454
+},
+{
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.0431
 },
 {
 "feature": "Giveaways per game",
@@ -237226,9 +237286,14 @@
 "logit": 0.041
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0405
+},
+{
 "feature": "Starters questionable",
 "key": "d_inj_starters_q",
-"logit": 0.0211
+"logit": -0.019
 },
 {
 "feature": "Field-goal accuracy 40+ yds",
@@ -237248,7 +237313,7 @@
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
 "key": "wx_cold",
-"logit": -0.0086
+"logit": -0.0077
 },
 {
 "feature": "Starters out/doubtful",
@@ -237314,12 +237379,12 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.4418,
-"p_away": 0.5582,
+"p_home": 0.4408,
+"p_away": 0.5592,
 "pick": "KC",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -237330,7 +237395,7 @@
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": -0.2703
+"logit": -0.2744
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -237350,12 +237415,12 @@
 ]
 },
 "latest": {
-"p_home": 0.4418,
-"p_away": 0.5582,
+"p_home": 0.4408,
+"p_away": 0.5592,
 "pick": "KC",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -237366,7 +237431,7 @@
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": -0.2703
+"logit": -0.2744
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -237394,21 +237459,21 @@
 "value": {
 "moneyline": {
 "pick": "KC",
-"odds": -143.0,
-"p": 0.5582,
-"break_even": 0.5885,
-"edge": -0.0303,
-"ev_per_100": -5.1
+"odds": -144.0,
+"p": 0.5592,
+"break_even": 0.5902,
+"edge": -0.031,
+"ev_per_100": -5.2
 },
 "spread": {
 "pick": "CIN",
 "line": 2.5,
-"odds": -101.0,
+"odds": 100.0,
 "odds_assumed": false,
 "p": 0.539,
-"break_even": 0.5025,
-"edge": 0.0366,
-"ev_per_100": 7.3
+"break_even": 0.5,
+"edge": 0.039,
+"ev_per_100": 7.8
 },
 "alt": [
 {
@@ -237462,62 +237527,62 @@
 ],
 "total": {
 "pick": "Over",
-"line": 47.5,
-"proj": 49.3,
-"odds": -112.0,
+"line": 46.5,
+"proj": 48.8,
+"odds": -117.0,
 "odds_assumed": false,
-"p": 0.5368,
-"break_even": 0.5283,
-"edge": 0.0085,
-"ev_per_100": 1.6,
+"p": 0.5511,
+"break_even": 0.5392,
+"edge": 0.0119,
+"ev_per_100": 2.2,
 "range80": [
-34,
+33,
 67
 ],
 "alt": [
 {
-"line": 37.5,
-"over": 0.8221,
-"fair_over": -462,
-"fair_under": 462
+"line": 36.5,
+"over": 0.8341,
+"fair_over": -503,
+"fair_under": 503
 },
 {
-"line": 40.5,
-"over": 0.747,
-"fair_over": -295,
-"fair_under": 295
+"line": 39.5,
+"over": 0.7583,
+"fair_over": -314,
+"fair_under": 314
 },
 {
-"line": 44.5,
-"over": 0.6254,
-"fair_over": -167,
-"fair_under": 167
+"line": 43.5,
+"over": 0.6419,
+"fair_over": -179,
+"fair_under": 179
 },
 {
-"line": 50.5,
-"over": 0.4407,
-"fair_over": 127,
-"fair_under": -127
+"line": 49.5,
+"over": 0.4595,
+"fair_over": 118,
+"fair_under": -118
 },
 {
-"line": 54.5,
-"over": 0.3116,
-"fair_over": 221,
-"fair_under": -221
+"line": 53.5,
+"over": 0.3221,
+"fair_over": 210,
+"fair_under": -210
 },
 {
-"line": 57.5,
-"over": 0.2508,
-"fair_over": 299,
-"fair_under": -299
+"line": 56.5,
+"over": 0.2613,
+"fair_over": 283,
+"fair_under": -283
 }
 ]
 }
 },
 "ou": {
 "pick": "Over",
-"line": 47.5,
-"proj": 49.3
+"line": 46.5,
+"proj": 48.8
 }
 }
 },
@@ -237710,6 +237775,21 @@
 "ats_home": true,
 "ou_pick": "Under",
 "total_line": 35.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.5155,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.5979,
+"p_stats": 0.5155,
+"spread_line": 3.5,
+"ml_home": -179.0,
+"ats_team": null,
+"ats_home": null,
+"ou_pick": "Under",
+"total_line": 35.5
 }
 ],
 "frozen": {
@@ -237726,14 +237806,19 @@
 "surface": "grass",
 "div_game": 0,
 "early": {
-"p_home": 0.4686,
-"p_away": 0.5314,
-"pick": "ATL",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"p_home": 0.5338,
+"p_away": 0.4662,
+"pick": "CLE",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
+{
+"feature": "QB change from last game",
+"key": "d_qb_change",
+"logit": 0.2272
+},
 {
 "feature": "QB time to throw (Next Gen Stats)",
 "key": "d_ngs_ttt",
@@ -237750,29 +237835,24 @@
 "logit": -0.1342
 },
 {
-"feature": "QB sack rate",
-"key": "d_qb_sack_rate",
-"logit": -0.1299
-},
-{
 "feature": "QB experience (dropbacks in window)",
 "key": "d_qb_db_hist",
-"logit": -0.122
+"logit": -0.1165
 },
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": 0.1114
+"logit": 0.1004
+},
+{
+"feature": "QB sack rate",
+"key": "d_qb_sack_rate",
+"logit": -0.0912
 },
 {
 "feature": "Wind at kickoff",
 "key": "wx_wind",
-"logit": 0.1108
-},
-{
-"feature": "QB EPA per dropback (trailing ~400 dropbacks)",
-"key": "d_qb_epa",
-"logit": -0.0955
+"logit": 0.0911
 },
 {
 "feature": "Rushing offense vs run defense",
@@ -237788,6 +237868,11 @@
 "feature": "Field-goal accuracy",
 "key": "d_fg_rate",
 "logit": -0.0558
+},
+{
+"feature": "QB EPA per dropback (trailing ~400 dropbacks)",
+"key": "d_qb_epa",
+"logit": -0.0534
 },
 {
 "feature": "Opponent-adjusted offensive EPA/play",
@@ -237810,11 +237895,6 @@
 "logit": 0.0416
 },
 {
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0412
-},
-{
 "feature": "Explosive plays gained vs allowed",
 "key": "d_explosive_edge",
 "logit": -0.0405
@@ -237825,9 +237905,19 @@
 "logit": -0.0404
 },
 {
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0372
+},
+{
 "feature": "Receiver separation (Next Gen Stats)",
 "key": "d_ngs_sep",
 "logit": 0.0216
+},
+{
+"feature": "QB completion % over expected",
+"key": "d_qb_cpoe",
+"logit": -0.0183
 },
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
@@ -237850,16 +237940,6 @@
 "logit": -0.0061
 },
 {
-"feature": "QB interception rate",
-"key": "d_qb_int_rate",
-"logit": 0.0037
-},
-{
-"feature": "QB completion % over expected",
-"key": "d_qb_cpoe",
-"logit": 0.0035
-},
-{
 "feature": "Cold vs visiting dome team",
 "key": "wx_cold_x_awaydome",
 "logit": 0.0033
@@ -237870,9 +237950,9 @@
 "logit": 0.0017
 },
 {
-"feature": "QB change from last game",
-"key": "d_qb_change",
-"logit": 0.0011
+"feature": "QB interception rate",
+"key": "d_qb_int_rate",
+"logit": 0.0013
 },
 {
 "feature": "QB scramble value",
@@ -237884,33 +237964,28 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.5456,
-"p_away": 0.4544,
+"p_home": 0.5155,
+"p_away": 0.4845,
 "pick": "CLE",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
-{
-"feature": "QB listed out",
-"key": "d_inj_qb_out",
-"logit": 0.2042
-},
 {
 "feature": "QB time to throw (Next Gen Stats)",
 "key": "d_ngs_ttt",
 "logit": 0.1846
 },
 {
+"feature": "QB change from last game",
+"key": "d_qb_change",
+"logit": 0.1578
+},
+{
 "feature": "Giveaways per game",
 "key": "d_to_per_game",
 "logit": -0.1574
-},
-{
-"feature": "QB sack rate",
-"key": "d_qb_sack_rate",
-"logit": -0.1238
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -237920,27 +237995,22 @@
 {
 "feature": "QB experience (dropbacks in window)",
 "key": "d_qb_db_hist",
-"logit": -0.1091
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.106
+"logit": -0.1041
 },
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": 0.1027
+"logit": 0.0926
 },
 {
-"feature": "Starters out/doubtful",
-"key": "d_inj_starters_out",
-"logit": 0.0877
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0871
 },
 {
-"feature": "QB EPA per dropback (trailing ~400 dropbacks)",
-"key": "d_qb_epa",
-"logit": -0.0865
+"feature": "QB sack rate",
+"key": "d_qb_sack_rate",
+"logit": -0.0869
 },
 {
 "feature": "Rushing offense vs run defense",
@@ -237963,6 +238033,11 @@
 "logit": 0.0495
 },
 {
+"feature": "QB EPA per dropback (trailing ~400 dropbacks)",
+"key": "d_qb_epa",
+"logit": -0.0483
+},
+{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": 0.0469
@@ -237978,11 +238053,6 @@
 "logit": -0.0407
 },
 {
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0391
-},
-{
 "feature": "Takeaways per game",
 "key": "d_takeaways_per_game",
 "logit": 0.0383
@@ -237993,9 +238063,24 @@
 "logit": -0.038
 },
 {
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0353
+},
+{
 "feature": "Receiver separation (Next Gen Stats)",
 "key": "d_ngs_sep",
 "logit": 0.0253
+},
+{
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": -0.019
+},
+{
+"feature": "QB completion % over expected",
+"key": "d_qb_cpoe",
+"logit": -0.0135
 },
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
@@ -238008,9 +238093,9 @@
 "logit": 0.0079
 },
 {
-"feature": "QB completion % over expected",
-"key": "d_qb_cpoe",
-"logit": 0.0026
+"feature": "Starters out/doubtful",
+"key": "d_inj_starters_out",
+"logit": -0.0036
 },
 {
 "feature": "Penalties per game",
@@ -238030,22 +238115,17 @@
 {
 "feature": "QB interception rate",
 "key": "d_qb_int_rate",
-"logit": 0.0015
-},
-{
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0011
-},
-{
-"feature": "QB change from last game",
-"key": "d_qb_change",
-"logit": 0.0008
+"logit": 0.0005
 },
 {
 "feature": "Rush yards over expected per carry (Next Gen Stats)",
 "key": "d_ngs_ryoe",
 "logit": -0.0004
+},
+{
+"feature": "QB listed out",
+"key": "d_inj_qb_out",
+"logit": 0.0004
 },
 {
 "feature": "OL starters out",
@@ -238061,51 +238141,51 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 50.53333333333333,
-"wind_mph": 11.533333333333333,
-"gust_mph": 28.2,
-"pop_pct": 73,
+"temp_f": 45.5,
+"wind_mph": 10.4,
+"gust_mph": 25.1,
+"pop_pct": 54,
 "valid_for": "2026-12-13T18:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
-"margin": 4.7,
+"margin": 3.5,
 "total": 35.4,
-"home": 22,
-"away": 21,
-"adjusted": true
+"home": 19,
+"away": 16,
+"adjusted": false
 },
 "market": {
-"home_moneyline": -221.0,
-"away_moneyline": 183.0,
-"p_home_devig": 0.6608,
-"spread_line": 4.5,
+"home_moneyline": -179.0,
+"away_moneyline": 151.0,
+"p_home_devig": 0.6169,
+"spread_line": 3.5,
 "total_line": 35.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": -1.5,
-"cur_spread_home": -4.5,
+"cur_spread_home": -3.5,
 "open_p_home": 0.5174,
-"cur_p_home": 0.6608,
+"cur_p_home": 0.6169,
 "open_ml": [
 -118.0,
 -102.0
 ],
 "cur_ml": [
--221.0,
-183.0
+-179.0,
+151.0
 ],
 "total_open": 40.5,
 "total": 35.5,
 "provider": "Draft Kings",
 "flags": [
-"Spread moved 3 pts toward CLE",
+"Spread moved 2 pts toward CLE",
 "Crossed the key number 3",
-"Win odds shifted 14 pts toward CLE"
+"Win odds shifted 10 pts toward CLE"
 ],
 "moves": [
 {
@@ -238179,12 +238259,74 @@
 "ml_away": 183.0,
 "total": 35.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": -3.5,
+"ml_home": -179.0,
+"ml_away": 151.0,
+"total": 35.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "ATL",
+"name": "Michael Penix Jr.",
+"pos": "QB",
+"status": "Cleared",
+"prev": "Out",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "ATL",
+"name": "Gervon Dexter Sr.",
+"pos": "DT",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "ATL",
+"name": "DeMarcco Hellams",
+"pos": "S",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "CLE",
+"name": "Mason Graham",
+"pos": "DT",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "CLE",
+"name": "Tytus Howard",
+"pos": "OT",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "CLE",
+"name": "Quincy Williams",
+"pos": "LB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
 {
 "team": "ATL",
 "name": "Michael Penix Jr.",
@@ -238237,60 +238379,6 @@
 "status": "Questionable",
 "prev": "Out",
 "seen": "2026-12-07T02:37:03+00:00",
-"starter": true
-},
-{
-"team": "CLE",
-"name": "Carson Schwesinger",
-"pos": "LB",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-07T02:37:03+00:00",
-"starter": false
-},
-{
-"team": "CLE",
-"name": "Justin Jefferson",
-"pos": "LB",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-07T02:37:03+00:00",
-"starter": true
-},
-{
-"team": "ATL",
-"name": "Jack Strand",
-"pos": "QB",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
-},
-{
-"team": "ATL",
-"name": "Michael Penix Jr.",
-"pos": "QB",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": true
-},
-{
-"team": "ATL",
-"name": "Zachariah Branch",
-"pos": "WR",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": true
-},
-{
-"team": "ATL",
-"name": "DeMarcco Hellams",
-"pos": "S",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-06T19:29:55+00:00",
 "starter": true
 }
 ],
@@ -238345,8 +238433,8 @@
 "ngs_yacoe": 1.2635747492795404,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 0.0,
-"inj_names_out": "Carson Schwesinger (LB, injured reserve); Deshaun Watson (QB, injured reserve)",
+"inj_starters_q": 3.0,
+"inj_names_out": "",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -238366,14 +238454,14 @@
 "adj_ppd": 1.7833566479928198,
 "l5_off_epa": -0.16631594189036447,
 "l5_def_epa": 0.08153482341931088,
-"qb_name": "Michael Penix Jr.",
-"qb_epa": -0.041065236700956284,
-"qb_cpoe": -3.024603298671403,
-"qb_int_rate": 0.02358872273254201,
-"qb_sack_rate": 0.05725023606966854,
-"qb_db_hist": 408.0,
-"qb_change": 0.0,
-"qb_blitz_epa": -0.12312311859544582,
+"qb_name": "Andy Dalton",
+"qb_epa": -0.06975004353863358,
+"qb_cpoe": -1.2792424782753589,
+"qb_int_rate": 0.027418638851281086,
+"qb_sack_rate": 0.06680946062726048,
+"qb_db_hist": 403.0,
+"qb_change": 1.0,
+"qb_blitz_epa": -0.10462505504733087,
 "third_rate": 0.31623787637514095,
 "rz_td_rate": 0.5895145141280455,
 "fg_rate": 0.7908201622681029,
@@ -238401,44 +238489,41 @@
 "ngs_sep": 2.9956095534551035,
 "ngs_yacoe": 1.5180878362792316,
 "inj_available": 1.0,
-"inj_starters_out": 1.0,
-"inj_starters_q": 0.0,
-"inj_names_out": "Michael Penix Jr. (QB, out, starter)",
+"inj_starters_out": 0.0,
+"inj_starters_q": 2.0,
+"inj_names_out": "",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
 "av_def_q": 0.0,
 "av_names": null
 },
-"qb_flags": [],
+"qb_flags": [
+"ATL: nflverse projected starter Andy Dalton differs from latest depth chart (Michael Penix Jr.); treat QB as uncertain"
+],
 "stats": {
-"p_home": 0.5456,
-"p_away": 0.4544,
+"p_home": 0.5155,
+"p_away": 0.4845,
 "pick": "CLE",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
-{
-"feature": "QB listed out",
-"key": "d_inj_qb_out",
-"logit": 0.2042
-},
 {
 "feature": "QB time to throw (Next Gen Stats)",
 "key": "d_ngs_ttt",
 "logit": 0.1846
 },
 {
+"feature": "QB change from last game",
+"key": "d_qb_change",
+"logit": 0.1578
+},
+{
 "feature": "Giveaways per game",
 "key": "d_to_per_game",
 "logit": -0.1574
-},
-{
-"feature": "QB sack rate",
-"key": "d_qb_sack_rate",
-"logit": -0.1238
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -238448,27 +238533,22 @@
 {
 "feature": "QB experience (dropbacks in window)",
 "key": "d_qb_db_hist",
-"logit": -0.1091
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.106
+"logit": -0.1041
 },
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": 0.1027
+"logit": 0.0926
 },
 {
-"feature": "Starters out/doubtful",
-"key": "d_inj_starters_out",
-"logit": 0.0877
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0871
 },
 {
-"feature": "QB EPA per dropback (trailing ~400 dropbacks)",
-"key": "d_qb_epa",
-"logit": -0.0865
+"feature": "QB sack rate",
+"key": "d_qb_sack_rate",
+"logit": -0.0869
 },
 {
 "feature": "Rushing offense vs run defense",
@@ -238491,6 +238571,11 @@
 "logit": 0.0495
 },
 {
+"feature": "QB EPA per dropback (trailing ~400 dropbacks)",
+"key": "d_qb_epa",
+"logit": -0.0483
+},
+{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": 0.0469
@@ -238506,11 +238591,6 @@
 "logit": -0.0407
 },
 {
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0391
-},
-{
 "feature": "Takeaways per game",
 "key": "d_takeaways_per_game",
 "logit": 0.0383
@@ -238521,9 +238601,24 @@
 "logit": -0.038
 },
 {
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0353
+},
+{
 "feature": "Receiver separation (Next Gen Stats)",
 "key": "d_ngs_sep",
 "logit": 0.0253
+},
+{
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": -0.019
+},
+{
+"feature": "QB completion % over expected",
+"key": "d_qb_cpoe",
+"logit": -0.0135
 },
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
@@ -238536,9 +238631,9 @@
 "logit": 0.0079
 },
 {
-"feature": "QB completion % over expected",
-"key": "d_qb_cpoe",
-"logit": 0.0026
+"feature": "Starters out/doubtful",
+"key": "d_inj_starters_out",
+"logit": -0.0036
 },
 {
 "feature": "Penalties per game",
@@ -238558,22 +238653,17 @@
 {
 "feature": "QB interception rate",
 "key": "d_qb_int_rate",
-"logit": 0.0015
-},
-{
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0011
-},
-{
-"feature": "QB change from last game",
-"key": "d_qb_change",
-"logit": 0.0008
+"logit": 0.0005
 },
 {
 "feature": "Rush yards over expected per carry (Next Gen Stats)",
 "key": "d_ngs_ryoe",
 "logit": -0.0004
+},
+{
+"feature": "QB listed out",
+"key": "d_inj_qb_out",
+"logit": 0.0004
 },
 {
 "feature": "OL starters out",
@@ -238589,23 +238679,23 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.6418,
-"p_away": 0.3582,
+"p_home": 0.5979,
+"p_away": 0.4021,
 "pick": "CLE",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
-"feature": "Betting market win probability (moneyline)",
-"key": "mkt_logit",
-"logit": 0.2481
-},
-{
 "feature": "Betting market point spread",
 "key": "mkt_spread",
-"logit": 0.2324
+"logit": 0.1523
+},
+{
+"feature": "Betting market win probability (moneyline)",
+"key": "mkt_logit",
+"logit": 0.1419
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -238625,23 +238715,23 @@
 ]
 },
 "latest": {
-"p_home": 0.6418,
-"p_away": 0.3582,
+"p_home": 0.5979,
+"p_away": 0.4021,
 "pick": "CLE",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
-"feature": "Betting market win probability (moneyline)",
-"key": "mkt_logit",
-"logit": 0.2481
-},
-{
 "feature": "Betting market point spread",
 "key": "mkt_spread",
-"logit": 0.2324
+"logit": 0.1523
+},
+{
+"feature": "Betting market win probability (moneyline)",
+"key": "mkt_logit",
+"logit": 0.1419
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -238661,90 +238751,28 @@
 ]
 },
 "latest_type": "crunch",
-"ats": {
-"team": "CLE",
-"line": -4.5,
-"edge": 0.2
-},
+"ats": null,
 "value": {
 "moneyline": {
 "pick": "CLE",
-"odds": -221.0,
-"p": 0.6418,
-"break_even": 0.6885,
-"edge": -0.0467,
+"odds": -179.0,
+"p": 0.5979,
+"break_even": 0.6416,
+"edge": -0.0437,
 "ev_per_100": -6.8
 },
-"spread": {
-"pick": "CLE",
-"line": -4.5,
-"odds": -108.0,
-"odds_assumed": false,
-"p": 0.503,
-"break_even": 0.5192,
-"edge": -0.0162,
-"ev_per_100": -3.1
-},
-"alt": [
-{
-"team": "CLE",
-"line": -14.5,
-"p": 0.2035,
-"fair_odds": 392
-},
-{
-"team": "CLE",
-"line": -11.5,
-"p": 0.274,
-"fair_odds": 265
-},
-{
-"team": "CLE",
-"line": -8.0,
-"p": 0.3695,
-"fair_odds": 171
-},
-{
-"team": "CLE",
-"line": -7.5,
-"p": 0.3889,
-"fair_odds": 157
-},
-{
-"team": "CLE",
-"line": -1.5,
-"p": 0.6216,
-"fair_odds": -164
-},
-{
-"team": "CLE",
-"line": -1.0,
-"p": 0.6449,
-"fair_odds": -182
-},
-{
-"team": "CLE",
-"line": 2.5,
-"p": 0.7538,
-"fair_odds": -306
-},
-{
-"team": "CLE",
-"line": 5.5,
-"p": 0.8198,
-"fair_odds": -455
-}
-],
+"spread": null,
+"alt": [],
 "total": {
 "pick": "Under",
 "line": 35.5,
 "proj": 35.4,
-"odds": -102.0,
+"odds": -106.0,
 "odds_assumed": false,
 "p": 0.5248,
-"break_even": 0.505,
-"edge": 0.0198,
-"ev_per_100": 3.9,
+"break_even": 0.5146,
+"edge": 0.0102,
+"ev_per_100": 2.0,
 "range80": [
 20,
 53
@@ -238985,6 +239013,21 @@
 "ats_home": true,
 "ou_pick": "Under",
 "total_line": 54.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.7438,
+"model_version": "v2.0.0",
+"weather_status": "roofed",
+"p_crunch": 0.7946,
+"p_stats": 0.7438,
+"spread_line": 9.5,
+"ml_home": -541.0,
+"ats_team": "DET",
+"ats_home": true,
+"ou_pick": "Under",
+"total_line": 54.5
 }
 ],
 "frozen": {
@@ -239004,9 +239047,9 @@
 "p_home": 0.7344,
 "p_away": 0.2656,
 "pick": "DET",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -239159,12 +239202,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.7477,
-"p_away": 0.2523,
+"p_home": 0.7438,
+"p_away": 0.2562,
 "pick": "DET",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -239220,7 +239263,7 @@
 {
 "feature": "Starters questionable",
 "key": "d_inj_starters_q",
-"logit": 0.0412
+"logit": 0.0211
 },
 {
 "feature": "QB experience (dropbacks in window)",
@@ -239339,37 +239382,40 @@
 "summary": "Roofed stadium; weather not a factor."
 },
 "score": {
-"margin": 8.7,
+"margin": 10.4,
 "total": 55.1,
-"home": 32,
-"away": 23,
+"home": 33,
+"away": 22,
 "adjusted": false
 },
 "market": {
-"home_moneyline": -432.0,
-"away_moneyline": 338.0,
-"p_home_devig": 0.7805,
-"spread_line": 7.5,
+"home_moneyline": -541.0,
+"away_moneyline": 410.0,
+"p_home_devig": 0.8115,
+"spread_line": 9.5,
 "total_line": 54.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": -7.5,
-"cur_spread_home": -7.5,
+"cur_spread_home": -9.5,
 "open_p_home": 0.7478,
-"cur_p_home": 0.7805,
+"cur_p_home": 0.8115,
 "open_ml": [
 -355.0,
 280.0
 ],
 "cur_ml": [
--432.0,
-338.0
+-541.0,
+410.0
 ],
 "total_open": 47.5,
 "total": 54.5,
 "provider": "Draft Kings",
-"flags": [],
+"flags": [
+"Spread moved 2 pts toward DET",
+"Win odds shifted 6 pts toward DET"
+],
 "moves": [
 {
 "t": "2026-12-04T07:59:24+00:00",
@@ -239458,12 +239504,29 @@
 "ml_away": 338.0,
 "total": 54.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": -9.5,
+"ml_home": -541.0,
+"ml_away": 410.0,
+"total": 54.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "TEN",
+"name": "Alontae Taylor",
+"pos": "CB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
 {
 "team": "TEN",
 "name": "Alontae Taylor",
@@ -239535,42 +239598,6 @@
 "prev": "Cleared",
 "seen": "2026-12-07T02:37:03+00:00",
 "starter": true
-},
-{
-"team": "TEN",
-"name": "Alontae Taylor",
-"pos": "CB",
-"status": "Out",
-"prev": "Questionable",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": true
-},
-{
-"team": "TEN",
-"name": "John Franklin-Myers",
-"pos": "DE",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": true
-},
-{
-"team": "TEN",
-"name": "Dan Moore Jr.",
-"pos": "OT",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": true
-},
-{
-"team": "TEN",
-"name": "Terrell Burgess",
-"pos": "S",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
 }
 ],
 "baseline_only": false
@@ -239625,7 +239652,7 @@
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
 "inj_starters_q": 2.0,
-"inj_names_out": "Isiah Pacheco (RB, injured reserve); Penei Sewell (OT, out)",
+"inj_names_out": "Isiah Pacheco (RB, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -239681,7 +239708,7 @@
 "ngs_yacoe": 1.0199489797513914,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 4.0,
+"inj_starters_q": 3.0,
 "inj_names_out": "",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
@@ -239691,12 +239718,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.7477,
-"p_away": 0.2523,
+"p_home": 0.7438,
+"p_away": 0.2562,
 "pick": "DET",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -239752,7 +239779,7 @@
 {
 "feature": "Starters questionable",
 "key": "d_inj_starters_q",
-"logit": 0.0412
+"logit": 0.0211
 },
 {
 "feature": "QB experience (dropbacks in window)",
@@ -239868,23 +239895,23 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.7477,
-"p_away": 0.2523,
+"p_home": 0.7946,
+"p_away": 0.2054,
 "pick": "DET",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": 0.5837
+"logit": 0.6901
 },
 {
 "feature": "Betting market point spread",
 "key": "mkt_spread",
-"logit": 0.4728
+"logit": 0.6331
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -239904,23 +239931,23 @@
 ]
 },
 "latest": {
-"p_home": 0.7477,
-"p_away": 0.2523,
+"p_home": 0.7946,
+"p_away": 0.2054,
 "pick": "DET",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": 0.5837
+"logit": 0.6901
 },
 {
 "feature": "Betting market point spread",
 "key": "mkt_spread",
-"logit": 0.4728
+"logit": 0.6331
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -239942,88 +239969,88 @@
 "latest_type": "crunch",
 "ats": {
 "team": "DET",
-"line": -7.5,
-"edge": 1.2
+"line": -9.5,
+"edge": 0.9
 },
 "value": {
 "moneyline": {
 "pick": "DET",
-"odds": -432.0,
-"p": 0.7477,
-"break_even": 0.812,
-"edge": -0.0643,
-"ev_per_100": -7.9
+"odds": -541.0,
+"p": 0.7946,
+"break_even": 0.844,
+"edge": -0.0494,
+"ev_per_100": -5.9
 },
 "spread": {
 "pick": "DET",
-"line": -7.5,
-"odds": -115.0,
+"line": -9.5,
+"odds": -111.0,
 "odds_assumed": false,
-"p": 0.5518,
-"break_even": 0.5349,
-"edge": 0.0169,
-"ev_per_100": 3.2
+"p": 0.539,
+"break_even": 0.5261,
+"edge": 0.013,
+"ev_per_100": 2.5
 },
 "alt": [
 {
 "team": "DET",
-"line": -17.5,
-"p": 0.2275,
-"fair_odds": 340
+"line": -19.5,
+"p": 0.2185,
+"fair_odds": 358
 },
 {
 "team": "DET",
-"line": -14.5,
-"p": 0.3056,
-"fair_odds": 227
+"line": -16.5,
+"p": 0.298,
+"fair_odds": 236
 },
 {
 "team": "DET",
-"line": -11.0,
-"p": 0.4016,
-"fair_odds": 149
+"line": -13.0,
+"p": 0.3938,
+"fair_odds": 154
 },
 {
 "team": "DET",
-"line": -10.5,
-"p": 0.4204,
-"fair_odds": 138
+"line": -12.5,
+"p": 0.4129,
+"fair_odds": 142
 },
 {
 "team": "DET",
-"line": -4.5,
-"p": 0.6577,
-"fair_odds": -192
+"line": -6.5,
+"p": 0.6456,
+"fair_odds": -182
 },
 {
 "team": "DET",
-"line": -4.0,
-"p": 0.6876,
-"fair_odds": -220
+"line": -6.0,
+"p": 0.6735,
+"fair_odds": -206
 },
 {
 "team": "DET",
-"line": -0.5,
-"p": 0.774,
-"fair_odds": -343
+"line": -2.5,
+"p": 0.7688,
+"fair_odds": -332
 },
 {
 "team": "DET",
-"line": 2.5,
-"p": 0.8356,
-"fair_odds": -508
+"line": 0.5,
+"p": 0.8318,
+"fair_odds": -495
 }
 ],
 "total": {
 "pick": "Under",
 "line": 54.5,
 "proj": 55.1,
-"odds": 100.0,
+"odds": -108.0,
 "odds_assumed": false,
 "p": 0.5023,
-"break_even": 0.5,
-"edge": 0.0023,
-"ev_per_100": 0.5,
+"break_even": 0.5192,
+"edge": -0.017,
+"ev_per_100": -3.3,
 "range80": [
 39,
 73
@@ -240264,6 +240291,21 @@
 "ats_home": false,
 "ou_pick": "Under",
 "total_line": 43.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.1685,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.0875,
+"p_stats": 0.1685,
+"spread_line": -15.5,
+"ml_home": 800.0,
+"ats_team": "CHI",
+"ats_home": false,
+"ou_pick": "Under",
+"total_line": 40.5
 }
 ],
 "frozen": {
@@ -240280,12 +240322,12 @@
 "surface": "grass",
 "div_game": 0,
 "early": {
-"p_home": 0.1493,
-"p_away": 0.8507,
+"p_home": 0.151,
+"p_away": 0.849,
 "pick": "CHI",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -240306,17 +240348,17 @@
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": -0.2378
+"logit": -0.2644
+},
+{
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.254
 },
 {
 "feature": "Opponent-adjusted offensive EPA/play",
 "key": "d_adj_off_off_epa",
 "logit": -0.2347
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.2192
 },
 {
 "feature": "QB time to throw (Next Gen Stats)",
@@ -240361,7 +240403,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": 0.0415
+"logit": 0.0462
 },
 {
 "feature": "Rushing offense vs run defense",
@@ -240438,12 +240480,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.1478,
-"p_away": 0.8522,
+"p_home": 0.1685,
+"p_away": 0.8315,
 "pick": "CHI",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -240462,19 +240504,19 @@
 "logit": -0.2606
 },
 {
-"feature": "Opponent-adjusted offensive EPA/play",
-"key": "d_adj_off_off_epa",
-"logit": -0.2418
-},
-{
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": -0.2193
+"logit": -0.2438
 },
 {
 "feature": "Wind at kickoff",
 "key": "wx_wind",
-"logit": 0.2096
+"logit": 0.2429
+},
+{
+"feature": "Opponent-adjusted offensive EPA/play",
+"key": "d_adj_off_off_epa",
+"logit": -0.2418
 },
 {
 "feature": "QB time to throw (Next Gen Stats)",
@@ -240482,14 +240524,14 @@
 "logit": -0.1453
 },
 {
-"feature": "Starters out/doubtful",
-"key": "d_inj_starters_out",
-"logit": -0.0949
-},
-{
 "feature": "QB sack rate",
 "key": "d_qb_sack_rate",
 "logit": -0.0923
+},
+{
+"feature": "Starters out/doubtful",
+"key": "d_inj_starters_out",
+"logit": 0.0877
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -240524,7 +240566,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": 0.0394
+"logit": 0.0439
 },
 {
 "feature": "Rushing offense vs run defense",
@@ -240539,7 +240581,7 @@
 {
 "feature": "Starters questionable",
 "key": "d_inj_starters_q",
-"logit": 0.0211
+"logit": -0.019
 },
 {
 "feature": "Explosive plays gained vs allowed",
@@ -240615,51 +240657,51 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 78.33333333333333,
-"wind_mph": 17.766666666666666,
-"gust_mph": 22.1,
-"pop_pct": 32,
+"temp_f": 81.10000000000001,
+"wind_mph": 19.766666666666666,
+"gust_mph": 25.1,
+"pop_pct": 31,
 "valid_for": "2026-12-13T18:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
-"margin": -17.4,
-"total": 41.6,
+"margin": -15.7,
+"total": 39.0,
 "home": 12,
-"away": 29,
+"away": 27,
 "adjusted": false
 },
 "market": {
-"home_moneyline": 1080.0,
-"away_moneyline": -2200.0,
-"p_home_devig": 0.0814,
-"spread_line": -16.5,
-"total_line": 43.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"home_moneyline": 800.0,
+"away_moneyline": -1320.0,
+"p_home_devig": 0.1068,
+"spread_line": -15.5,
+"total_line": 40.5,
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": 5.5,
-"cur_spread_home": 16.5,
+"cur_spread_home": 15.5,
 "open_p_home": 0.3194,
-"cur_p_home": 0.0814,
+"cur_p_home": 0.1068,
 "open_ml": [
 200.0,
 -245.0
 ],
 "cur_ml": [
-1080.0,
--2200.0
+800.0,
+-1320.0
 ],
 "total_open": 46.5,
-"total": 43.5,
+"total": 40.5,
 "provider": "Draft Kings",
 "flags": [
-"Spread moved 11 pts toward CHI",
+"Spread moved 10 pts toward CHI",
 "Crossed the key number 7",
-"Win odds shifted 24 pts toward CHI"
+"Win odds shifted 21 pts toward CHI"
 ],
 "moves": [
 {
@@ -240741,12 +240783,83 @@
 "ml_away": -2200.0,
 "total": 43.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": 15.5,
+"ml_home": 800.0,
+"ml_away": -1320.0,
+"total": 40.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "CHI",
+"name": "D'Andre Swift",
+"pos": "RB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "CHI",
+"name": "Caleb Williams",
+"pos": "QB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "CHI",
+"name": "Kyler Gordon",
+"pos": "CB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "CHI",
+"name": "Josh Blackwell",
+"pos": "CB",
+"status": "Out",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": false
+},
+{
+"team": "MIA",
+"name": "Dante Trader Jr.",
+"pos": "S",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "MIA",
+"name": "JuJu Brents",
+"pos": "CB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "MIA",
+"name": "Willie Gay Jr.",
+"pos": "LB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
 {
 "team": "CHI",
 "name": "Kyler Gordon",
@@ -240761,24 +240874,6 @@
 "name": "Willie Gay Jr.",
 "pos": "LB",
 "status": "Questionable",
-"prev": "Cleared",
-"seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "MIA",
-"name": "Bradley Pinion",
-"pos": "P",
-"status": "Injured Reserve",
-"prev": "Cleared",
-"seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "MIA",
-"name": "Chris Johnson",
-"pos": "CB",
-"status": "Injured Reserve",
 "prev": "Cleared",
 "seen": "2026-12-08T22:35:42+00:00",
 "starter": true
@@ -240807,51 +240902,6 @@
 "pos": "CB",
 "status": "Cleared",
 "prev": "Out",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "MIA",
-"name": "Willie Gay Jr.",
-"pos": "LB",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "MIA",
-"name": "Jared Wayne",
-"pos": "WR",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": false
-},
-{
-"team": "MIA",
-"name": "Bradley Pinion",
-"pos": "P",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "MIA",
-"name": "Seydou Traore",
-"pos": "TE",
-"status": "Out",
-"prev": "Questionable",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": false
-},
-{
-"team": "MIA",
-"name": "Ollie Gordon II",
-"pos": "RB",
-"status": "Questionable",
-"prev": null,
 "seen": "2026-12-08T00:42:55+00:00",
 "starter": true
 }
@@ -240906,9 +240956,9 @@
 "ngs_sep": 2.951312509409846,
 "ngs_yacoe": 0.4855024625326468,
 "inj_available": 1.0,
-"inj_starters_out": 2.0,
-"inj_starters_q": 1.0,
-"inj_names_out": "Bradley Pinion (P, injured reserve, starter); Chris Johnson (CB, injured reserve, starter); Seydou Traore (TE, injured reserve)",
+"inj_starters_out": 0.0,
+"inj_starters_q": 2.0,
+"inj_names_out": "Malik Willis (QB, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -240964,8 +241014,8 @@
 "ngs_yacoe": 0.8822125696687056,
 "inj_available": 1.0,
 "inj_starters_out": 1.0,
-"inj_starters_q": 2.0,
-"inj_names_out": "Colston Loveland (TE, out, starter); Hayden Large (TE, injured reserve)",
+"inj_starters_q": 1.0,
+"inj_names_out": "Colston Loveland (TE, out, starter); Josh Blackwell (CB, out); Hayden Large (TE, injured reserve); Coby Bryant (S, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -240974,12 +241024,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.1478,
-"p_away": 0.8522,
+"p_home": 0.1685,
+"p_away": 0.8315,
 "pick": "CHI",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -240998,19 +241048,19 @@
 "logit": -0.2606
 },
 {
-"feature": "Opponent-adjusted offensive EPA/play",
-"key": "d_adj_off_off_epa",
-"logit": -0.2418
-},
-{
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": -0.2193
+"logit": -0.2438
 },
 {
 "feature": "Wind at kickoff",
 "key": "wx_wind",
-"logit": 0.2096
+"logit": 0.2429
+},
+{
+"feature": "Opponent-adjusted offensive EPA/play",
+"key": "d_adj_off_off_epa",
+"logit": -0.2418
 },
 {
 "feature": "QB time to throw (Next Gen Stats)",
@@ -241018,14 +241068,14 @@
 "logit": -0.1453
 },
 {
-"feature": "Starters out/doubtful",
-"key": "d_inj_starters_out",
-"logit": -0.0949
-},
-{
 "feature": "QB sack rate",
 "key": "d_qb_sack_rate",
 "logit": -0.0923
+},
+{
+"feature": "Starters out/doubtful",
+"key": "d_inj_starters_out",
+"logit": 0.0877
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -241060,7 +241110,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": 0.0394
+"logit": 0.0439
 },
 {
 "feature": "Rushing offense vs run defense",
@@ -241075,7 +241125,7 @@
 {
 "feature": "Starters questionable",
 "key": "d_inj_starters_q",
-"logit": 0.0211
+"logit": -0.019
 },
 {
 "feature": "Explosive plays gained vs allowed",
@@ -241151,23 +241201,23 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.0697,
-"p_away": 0.9303,
+"p_home": 0.0875,
+"p_away": 0.9125,
 "pick": "CHI",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
-"feature": "Betting market win probability (moneyline)",
-"key": "mkt_logit",
-"logit": -1.4751
-},
-{
 "feature": "Betting market point spread",
 "key": "mkt_spread",
-"logit": -1.4504
+"logit": -1.3702
+},
+{
+"feature": "Betting market win probability (moneyline)",
+"key": "mkt_logit",
+"logit": -1.3081
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -241187,23 +241237,23 @@
 ]
 },
 "latest": {
-"p_home": 0.0697,
-"p_away": 0.9303,
+"p_home": 0.0875,
+"p_away": 0.9125,
 "pick": "CHI",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
-"feature": "Betting market win probability (moneyline)",
-"key": "mkt_logit",
-"logit": -1.4751
-},
-{
 "feature": "Betting market point spread",
 "key": "mkt_spread",
-"logit": -1.4504
+"logit": -1.3702
+},
+{
+"feature": "Betting market win probability (moneyline)",
+"key": "mkt_logit",
+"logit": -1.3081
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -241225,136 +241275,136 @@
 "latest_type": "crunch",
 "ats": {
 "team": "CHI",
-"line": -16.5,
-"edge": 0.9
+"line": -15.5,
+"edge": 0.2
 },
 "value": {
 "moneyline": {
 "pick": "CHI",
-"odds": -2200.0,
-"p": 0.9303,
-"break_even": 0.9565,
-"edge": -0.0262,
-"ev_per_100": -2.7
+"odds": -1320.0,
+"p": 0.9125,
+"break_even": 0.9296,
+"edge": -0.0171,
+"ev_per_100": -1.8
 },
 "spread": {
 "pick": "CHI",
-"line": -16.5,
-"odds": -117.0,
+"line": -15.5,
+"odds": -110.0,
 "odds_assumed": false,
-"p": 0.5413,
-"break_even": 0.5392,
-"edge": 0.0021,
-"ev_per_100": 0.4
+"p": 0.5173,
+"break_even": 0.5238,
+"edge": -0.0065,
+"ev_per_100": -1.2
 },
 "alt": [
 {
 "team": "CHI",
-"line": -26.5,
-"p": 0.205,
-"fair_odds": 388
+"line": -25.5,
+"p": 0.1877,
+"fair_odds": 433
 },
 {
 "team": "CHI",
-"line": -23.5,
-"p": 0.2763,
-"fair_odds": 262
+"line": -22.5,
+"p": 0.2553,
+"fair_odds": 292
 },
 {
 "team": "CHI",
-"line": -20.0,
-"p": 0.3966,
-"fair_odds": 152
+"line": -19.0,
+"p": 0.3691,
+"fair_odds": 171
 },
 {
 "team": "CHI",
-"line": -19.5,
-"p": 0.4197,
-"fair_odds": 138
+"line": -18.5,
+"p": 0.3904,
+"fair_odds": 156
 },
 {
 "team": "CHI",
-"line": -13.5,
-"p": 0.6434,
-"fair_odds": -180
+"line": -12.5,
+"p": 0.6239,
+"fair_odds": -166
 },
 {
 "team": "CHI",
-"line": -13.0,
-"p": 0.6597,
-"fair_odds": -194
+"line": -12.0,
+"p": 0.6417,
+"fair_odds": -179
 },
 {
 "team": "CHI",
-"line": -9.5,
-"p": 0.75,
-"fair_odds": -300
+"line": -8.5,
+"p": 0.738,
+"fair_odds": -282
 },
 {
 "team": "CHI",
-"line": -6.5,
-"p": 0.8168,
-"fair_odds": -446
+"line": -5.5,
+"p": 0.8033,
+"fair_odds": -408
 }
 ],
 "total": {
 "pick": "Under",
-"line": 43.5,
-"proj": 41.6,
-"odds": -118.0,
+"line": 40.5,
+"proj": 39.0,
+"odds": -106.0,
 "odds_assumed": false,
-"p": 0.5841,
-"break_even": 0.5413,
-"edge": 0.0428,
-"ev_per_100": 7.9,
+"p": 0.5683,
+"break_even": 0.5146,
+"edge": 0.0538,
+"ev_per_100": 10.4,
 "range80": [
-26,
-60
+23,
+57
 ],
 "alt": [
 {
+"line": 30.5,
+"over": 0.7402,
+"fair_over": -285,
+"fair_under": 285
+},
+{
 "line": 33.5,
-"over": 0.7297,
-"fair_over": -270,
-"fair_under": 270
+"over": 0.6471,
+"fair_over": -183,
+"fair_under": 183
 },
 {
-"line": 36.5,
-"over": 0.6381,
-"fair_over": -176,
-"fair_under": 176
+"line": 37.5,
+"over": 0.527,
+"fair_over": -111,
+"fair_under": 111
 },
 {
-"line": 40.5,
-"over": 0.5143,
-"fair_over": -106,
-"fair_under": 106
+"line": 43.5,
+"over": 0.3288,
+"fair_over": 204,
+"fair_under": -204
 },
 {
-"line": 46.5,
-"over": 0.3168,
-"fair_over": 216,
-"fair_under": -216
+"line": 47.5,
+"over": 0.2425,
+"fair_over": 312,
+"fair_under": -312
 },
 {
 "line": 50.5,
-"over": 0.235,
-"fair_over": 326,
-"fair_under": -326
-},
-{
-"line": 53.5,
-"over": 0.1824,
-"fair_over": 448,
-"fair_under": -448
+"over": 0.1892,
+"fair_over": 429,
+"fair_under": -429
 }
 ]
 }
 },
 "ou": {
 "pick": "Under",
-"line": 43.5,
-"proj": 41.6
+"line": 40.5,
+"proj": 39.0
 }
 }
 },
@@ -241547,6 +241597,21 @@
 "ats_home": true,
 "ou_pick": "Over",
 "total_line": 42.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.3643,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.4326,
+"p_stats": 0.3643,
+"spread_line": -3.0,
+"ml_home": 129.0,
+"ats_team": "NYJ",
+"ats_home": true,
+"ou_pick": "Over",
+"total_line": 42.5
 }
 ],
 "frozen": {
@@ -241563,12 +241628,12 @@
 "surface": "fieldturf",
 "div_game": 0,
 "early": {
-"p_home": 0.3739,
-"p_away": 0.6261,
+"p_home": 0.3732,
+"p_away": 0.6268,
 "pick": "DEN",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -241617,14 +241682,14 @@
 "logit": 0.0466
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0424
-},
-{
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": -0.0419
+"logit": -0.0405
+},
+{
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0378
 },
 {
 "feature": "Takeaways per game",
@@ -241672,13 +241737,13 @@
 "logit": -0.0082
 },
 {
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0052
-},
-{
 "feature": "Penalties per game",
 "key": "d_pen_per_game",
+"logit": -0.0051
+},
+{
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
 "logit": -0.0051
 },
 {
@@ -241721,12 +241786,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.365,
-"p_away": 0.635,
+"p_home": 0.3643,
+"p_away": 0.6357,
 "pick": "DEN",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -241770,11 +241835,6 @@
 "logit": 0.0422
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0405
-},
-{
 "feature": "QB completion % over expected",
 "key": "d_qb_cpoe",
 "logit": 0.0389
@@ -241782,7 +241842,12 @@
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": -0.0387
+"logit": -0.0373
+},
+{
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0361
 },
 {
 "feature": "Takeaways per game",
@@ -241832,7 +241897,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": -0.005
+"logit": -0.0048
 },
 {
 "feature": "Starters out/doubtful",
@@ -241898,43 +241963,43 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 50.5,
-"wind_mph": 7.6000000000000005,
-"gust_mph": 14.3,
+"temp_f": 53.199999999999996,
+"wind_mph": 7.333333333333333,
+"gust_mph": 15.9,
 "pop_pct": 0,
 "valid_for": "2026-12-13T18:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
-"margin": -2.1,
-"total": 43.2,
+"margin": -2.0,
+"total": 43.3,
 "home": 21,
 "away": 23,
 "adjusted": false
 },
 "market": {
 "home_moneyline": 129.0,
-"away_moneyline": -153.0,
-"p_home_devig": 0.4193,
+"away_moneyline": -152.0,
+"p_home_devig": 0.4199,
 "spread_line": -3.0,
 "total_line": 42.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": 5.5,
 "cur_spread_home": 3.0,
 "open_p_home": 0.3194,
-"cur_p_home": 0.4193,
+"cur_p_home": 0.4199,
 "open_ml": [
 200.0,
 -245.0
 ],
 "cur_ml": [
 129.0,
--153.0
+-152.0
 ],
 "total_open": 40.5,
 "total": 42.5,
@@ -241999,6 +242064,14 @@
 "ml_away": -153.0,
 "total": 42.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": 3.0,
+"ml_home": 129.0,
+"ml_away": -152.0,
+"total": 42.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
@@ -242006,57 +242079,39 @@
 "injury_news": {
 "items": [
 {
+"team": "NYJ",
+"name": "David Bailey",
+"pos": "LB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NYJ",
+"name": "Jamien Sherwood",
+"pos": "LB",
+"status": "Questionable",
+"prev": null,
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NYJ",
+"name": "David Onyemata",
+"pos": "DT",
+"status": "Cleared",
+"prev": "Injured Reserve",
+"seen": "2026-12-08T22:35:42+00:00",
+"starter": true
+},
+{
 "team": "DEN",
 "name": "Nick Gargiulo",
 "pos": "G",
 "status": "Out",
 "prev": null,
 "seen": "2026-12-08T00:42:55+00:00",
-"starter": false
-},
-{
-"team": "DEN",
-"name": "Sam Ehlinger",
-"pos": "QB",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "DEN",
-"name": "Dallen Bentley",
-"pos": "TE",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "DEN",
-"name": "Lil'Jordan Humphrey",
-"pos": "WR",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "DEN",
-"name": "Kage Casey",
-"pos": "OT",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "DEN",
-"name": "Taylor Rapp",
-"pos": "S",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
 "starter": false
 }
 ],
@@ -242169,7 +242224,7 @@
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
 "inj_starters_q": 0.0,
-"inj_names_out": "Caleb Lohner (TE, injured reserve)",
+"inj_names_out": "Eyioma Uwazurike (DE, injured reserve); Caleb Lohner (TE, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -242178,12 +242233,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.365,
-"p_away": 0.635,
+"p_home": 0.3643,
+"p_away": 0.6357,
 "pick": "DEN",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -242227,11 +242282,6 @@
 "logit": 0.0422
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0405
-},
-{
 "feature": "QB completion % over expected",
 "key": "d_qb_cpoe",
 "logit": 0.0389
@@ -242239,7 +242289,12 @@
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": -0.0387
+"logit": -0.0373
+},
+{
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0361
 },
 {
 "feature": "Takeaways per game",
@@ -242289,7 +242344,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": -0.005
+"logit": -0.0048
 },
 {
 "feature": "Starters out/doubtful",
@@ -242355,12 +242410,12 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.4323,
-"p_away": 0.5677,
+"p_home": 0.4326,
+"p_away": 0.5674,
 "pick": "DEN",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -242371,7 +242426,7 @@
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": -0.3053
+"logit": -0.3039
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -242391,12 +242446,12 @@
 ]
 },
 "latest": {
-"p_home": 0.4323,
-"p_away": 0.5677,
+"p_home": 0.4326,
+"p_away": 0.5674,
 "pick": "DEN",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -242407,7 +242462,7 @@
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": -0.3053
+"logit": -0.3039
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -242430,127 +242485,127 @@
 "ats": {
 "team": "NYJ",
 "line": 3.0,
-"edge": 0.9
+"edge": 1.0
 },
 "value": {
 "moneyline": {
 "pick": "DEN",
-"odds": -153.0,
-"p": 0.5677,
-"break_even": 0.6047,
-"edge": -0.037,
-"ev_per_100": -6.1
+"odds": -152.0,
+"p": 0.5674,
+"break_even": 0.6032,
+"edge": -0.0358,
+"ev_per_100": -5.9
 },
 "spread": {
 "pick": "NYJ",
 "line": 3.0,
 "odds": -117.0,
 "odds_assumed": false,
-"p": 0.54,
+"p": 0.5455,
 "break_even": 0.5392,
-"edge": 0.0009,
-"ev_per_100": 0.2
+"edge": 0.0064,
+"ev_per_100": 1.2
 },
 "alt": [
 {
 "team": "NYJ",
 "line": -7.0,
-"p": 0.2136,
-"fair_odds": 368
+"p": 0.2149,
+"fair_odds": 365
 },
 {
 "team": "NYJ",
 "line": -4.0,
-"p": 0.2908,
-"fair_odds": 244
+"p": 0.2922,
+"fair_odds": 242
 },
 {
 "team": "NYJ",
 "line": -0.5,
-"p": 0.3934,
-"fair_odds": 154
+"p": 0.3986,
+"fair_odds": 151
 },
 {
 "team": "NYJ",
 "line": 0.0,
-"p": 0.4084,
-"fair_odds": 145
+"p": 0.4123,
+"fair_odds": 143
 },
 {
 "team": "NYJ",
 "line": 6.0,
-"p": 0.6532,
-"fair_odds": -188
+"p": 0.6571,
+"fair_odds": -192
 },
 {
 "team": "NYJ",
 "line": 6.5,
-"p": 0.6659,
-"fair_odds": -199
+"p": 0.6697,
+"fair_odds": -203
 },
 {
 "team": "NYJ",
 "line": 10.0,
-"p": 0.7762,
-"fair_odds": -347
+"p": 0.7783,
+"fair_odds": -351
 },
 {
 "team": "NYJ",
 "line": 13.0,
-"p": 0.8375,
-"fair_odds": -515
+"p": 0.8403,
+"fair_odds": -526
 }
 ],
 "total": {
 "pick": "Over",
 "line": 42.5,
-"proj": 43.2,
+"proj": 43.3,
 "odds": -116.0,
 "odds_assumed": false,
-"p": 0.5008,
+"p": 0.5045,
 "break_even": 0.537,
-"edge": -0.0363,
-"ev_per_100": -6.8,
+"edge": -0.0325,
+"ev_per_100": -6.1,
 "range80": [
-27,
+28,
 61
 ],
 "alt": [
 {
 "line": 32.5,
-"over": 0.7928,
-"fair_over": -383,
-"fair_under": 383
+"over": 0.7958,
+"fair_over": -390,
+"fair_under": 390
 },
 {
 "line": 35.5,
-"over": 0.7177,
-"fair_over": -254,
-"fair_under": 254
+"over": 0.7222,
+"fair_over": -260,
+"fair_under": 260
 },
 {
 "line": 39.5,
-"over": 0.5871,
-"fair_over": -142,
-"fair_under": 142
+"over": 0.5893,
+"fair_over": -144,
+"fair_under": 144
 },
 {
 "line": 45.5,
-"over": 0.4024,
-"fair_over": 149,
-"fair_under": -149
+"over": 0.4054,
+"fair_over": 147,
+"fair_under": -147
 },
 {
 "line": 49.5,
-"over": 0.2875,
-"fair_over": 248,
-"fair_under": -248
+"over": 0.2913,
+"fair_over": 243,
+"fair_under": -243
 },
 {
 "line": 52.5,
-"over": 0.2282,
-"fair_over": 338,
-"fair_under": -338
+"over": 0.2305,
+"fair_over": 334,
+"fair_under": -334
 }
 ]
 }
@@ -242558,7 +242613,7 @@
 "ou": {
 "pick": "Over",
 "line": 42.5,
-"proj": 43.2
+"proj": 43.3
 }
 }
 },
@@ -242751,6 +242806,21 @@
 "ats_home": false,
 "ou_pick": "Under",
 "total_line": 41.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.4913,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.5532,
+"p_stats": 0.4913,
+"spread_line": 2.5,
+"ml_home": -139.0,
+"ats_team": "IND",
+"ats_home": false,
+"ou_pick": "Under",
+"total_line": 41.5
 }
 ],
 "frozen": {
@@ -242767,12 +242837,12 @@
 "surface": "grass",
 "div_game": 0,
 "early": {
-"p_home": 0.4989,
-"p_away": 0.5011,
-"pick": "IND",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"p_home": 0.5042,
+"p_away": 0.4958,
+"pick": "PHI",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -242811,14 +242881,14 @@
 "logit": -0.0809
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0772
+},
+{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": 0.0636
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0586
 },
 {
 "feature": "Rushing offense vs run defense",
@@ -242826,14 +242896,14 @@
 "logit": -0.0359
 },
 {
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.031
+},
+{
 "feature": "Opponent-adjusted defensive EPA/play",
 "key": "d_adj_def_off_epa",
 "logit": 0.0294
-},
-{
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0275
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -242863,7 +242933,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": -0.0097
+"logit": -0.0108
 },
 {
 "feature": "Explosive plays gained vs allowed",
@@ -242925,12 +242995,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.4964,
-"p_away": 0.5036,
+"p_home": 0.4913,
+"p_away": 0.5087,
 "pick": "IND",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -242964,6 +243034,11 @@
 "logit": -0.0771
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0738
+},
+{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": 0.0716
@@ -242974,24 +243049,24 @@
 "logit": 0.0631
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0561
-},
-{
 "feature": "Rushing offense vs run defense",
 "key": "d_rush_vs_rundef",
 "logit": -0.0409
 },
 {
-"feature": "Opponent-adjusted defensive EPA/play",
-"key": "d_adj_def_off_epa",
-"logit": 0.0257
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": -0.0391
 },
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": 0.0253
+"logit": 0.0286
+},
+{
+"feature": "Opponent-adjusted defensive EPA/play",
+"key": "d_adj_def_off_epa",
+"logit": 0.0257
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -243016,7 +243091,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": -0.0092
+"logit": -0.0103
 },
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
@@ -243064,11 +243139,6 @@
 "logit": -0.0012
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0011
-},
-{
 "feature": "QB change from last game",
 "key": "d_qb_change",
 "logit": 0.0008
@@ -243102,50 +243172,51 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 51.833333333333336,
-"wind_mph": 8.533333333333333,
-"gust_mph": 15.4,
+"temp_f": 54.699999999999996,
+"wind_mph": 9.6,
+"gust_mph": 20.4,
 "pop_pct": 1,
 "valid_for": "2026-12-13T18:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
-"margin": 2.9,
-"total": 41.5,
-"home": 24,
-"away": 23,
-"adjusted": true
+"margin": 2.2,
+"total": 41.3,
+"home": 22,
+"away": 20,
+"adjusted": false
 },
 "market": {
-"home_moneyline": -157.0,
-"away_moneyline": 133.0,
-"p_home_devig": 0.5874,
-"spread_line": 3.0,
+"home_moneyline": -139.0,
+"away_moneyline": 118.0,
+"p_home_devig": 0.5591,
+"spread_line": 2.5,
 "total_line": 41.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": -5.5,
-"cur_spread_home": -3.0,
+"cur_spread_home": -2.5,
 "open_p_home": 0.6806,
-"cur_p_home": 0.5874,
+"cur_p_home": 0.5591,
 "open_ml": [
 -245.0,
 200.0
 ],
 "cur_ml": [
--157.0,
-133.0
+-139.0,
+118.0
 ],
 "total_open": 46.5,
 "total": 41.5,
 "provider": "Draft Kings",
 "flags": [
-"Spread moved 2.5 pts toward IND",
-"Win odds shifted 9 pts toward IND"
+"Spread moved 3 pts toward IND",
+"Crossed the key number 3",
+"Win odds shifted 12 pts toward IND"
 ],
 "moves": [
 {
@@ -243203,12 +243274,110 @@
 "ml_away": 133.0,
 "total": 41.5,
 "provider": "DraftKings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": -2.5,
+"ml_home": -139.0,
+"ml_away": 118.0,
+"total": 41.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "IND",
+"name": "Charvarius Ward",
+"pos": "CB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "IND",
+"name": "Arden Key",
+"pos": "DE",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "IND",
+"name": "Jalen Travis",
+"pos": "OT",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "PHI",
+"name": "Quinyon Mitchell",
+"pos": "CB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "PHI",
+"name": "Jihaad Campbell",
+"pos": "LB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "PHI",
+"name": "Dallas Goedert",
+"pos": "TE",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "PHI",
+"name": "Marcus Epps",
+"pos": "S",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "PHI",
+"name": "Jonathan Jones",
+"pos": "CB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "PHI",
+"name": "Jeremiah Trotter Jr.",
+"pos": "LB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "PHI",
+"name": "Byron Young",
+"pos": "DT",
+"status": "Questionable",
+"prev": null,
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
 {
 "team": "IND",
 "name": "Charvarius Ward",
@@ -243225,96 +243394,6 @@
 "status": "Questionable",
 "prev": "Out",
 "seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "IND",
-"name": "Seth McGowan",
-"pos": "RB",
-"status": "Questionable",
-"prev": "Cleared",
-"seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "PHI",
-"name": "Dallas Goedert",
-"pos": "TE",
-"status": "Questionable",
-"prev": "Out",
-"seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "PHI",
-"name": "Marcus Epps",
-"pos": "S",
-"status": "Questionable",
-"prev": "Out",
-"seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "PHI",
-"name": "Jonathan Jones",
-"pos": "CB",
-"status": "Questionable",
-"prev": "Out",
-"seen": "2026-12-08T22:35:42+00:00",
-"starter": true
-},
-{
-"team": "IND",
-"name": "Seth McGowan",
-"pos": "RB",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "PHI",
-"name": "Dallas Goedert",
-"pos": "TE",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "PHI",
-"name": "Marcus Epps",
-"pos": "S",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "PHI",
-"name": "Jeremiah Trotter Jr.",
-"pos": "LB",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "PHI",
-"name": "Marcus Epps",
-"pos": "S",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-07T02:37:03+00:00",
-"starter": true
-},
-{
-"team": "PHI",
-"name": "Jeremiah Trotter Jr.",
-"pos": "LB",
-"status": "Questionable",
-"prev": null,
-"seen": "2026-12-07T02:37:03+00:00",
 "starter": true
 }
 ],
@@ -243369,8 +243448,8 @@
 "ngs_yacoe": -0.08340021222276063,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 3.0,
-"inj_names_out": "Jalen Hurts (QB, injured reserve)",
+"inj_starters_q": 4.0,
+"inj_names_out": "",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -243426,8 +243505,8 @@
 "ngs_yacoe": 0.77596271628218,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 3.0,
-"inj_names_out": "",
+"inj_starters_q": 2.0,
+"inj_names_out": "Alec Pierce (WR, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -243438,12 +243517,12 @@
 "IND: nflverse projected starter Anthony Richardson differs from latest depth chart (Anthony Richardson Sr.); treat QB as uncertain"
 ],
 "stats": {
-"p_home": 0.4964,
-"p_away": 0.5036,
+"p_home": 0.4913,
+"p_away": 0.5087,
 "pick": "IND",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -243477,6 +243556,11 @@
 "logit": -0.0771
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0738
+},
+{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": 0.0716
@@ -243487,24 +243571,24 @@
 "logit": 0.0631
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0561
-},
-{
 "feature": "Rushing offense vs run defense",
 "key": "d_rush_vs_rundef",
 "logit": -0.0409
 },
 {
-"feature": "Opponent-adjusted defensive EPA/play",
-"key": "d_adj_def_off_epa",
-"logit": 0.0257
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": -0.0391
 },
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": 0.0253
+"logit": 0.0286
+},
+{
+"feature": "Opponent-adjusted defensive EPA/play",
+"key": "d_adj_def_off_epa",
+"logit": 0.0257
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -243529,7 +243613,7 @@
 {
 "feature": "Wind \u00d7 long field-goal edge",
 "key": "wx_wind_x_fg",
-"logit": -0.0092
+"logit": -0.0103
 },
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
@@ -243577,11 +243661,6 @@
 "logit": -0.0012
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0011
-},
-{
 "feature": "QB change from last game",
 "key": "d_qb_change",
 "logit": 0.0008
@@ -243615,28 +243694,28 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.5789,
-"p_away": 0.4211,
+"p_home": 0.5532,
+"p_away": 0.4468,
 "pick": "PHI",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market point spread",
 "key": "mkt_spread",
-"logit": 0.1122
-},
-{
-"feature": "Betting market win probability (moneyline)",
-"key": "mkt_logit",
-"logit": 0.0731
+"logit": 0.0722
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
 "key": "d_adj_def_off_epa",
 "logit": -0.0396
+},
+{
+"feature": "Betting market win probability (moneyline)",
+"key": "mkt_logit",
+"logit": 0.0086
 },
 {
 "feature": "Home-field advantage",
@@ -243651,28 +243730,28 @@
 ]
 },
 "latest": {
-"p_home": 0.5789,
-"p_away": 0.4211,
+"p_home": 0.5532,
+"p_away": 0.4468,
 "pick": "PHI",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market point spread",
 "key": "mkt_spread",
-"logit": 0.1122
-},
-{
-"feature": "Betting market win probability (moneyline)",
-"key": "mkt_logit",
-"logit": 0.0731
+"logit": 0.0722
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
 "key": "d_adj_def_off_epa",
 "logit": -0.0396
+},
+{
+"feature": "Betting market win probability (moneyline)",
+"key": "mkt_logit",
+"logit": 0.0086
 },
 {
 "feature": "Home-field advantage",
@@ -243689,128 +243768,128 @@
 "latest_type": "crunch",
 "ats": {
 "team": "IND",
-"line": 3.0,
-"edge": 0.1
+"line": 2.5,
+"edge": 0.3
 },
 "value": {
 "moneyline": {
 "pick": "PHI",
-"odds": -157.0,
-"p": 0.5789,
-"break_even": 0.6109,
-"edge": -0.032,
-"ev_per_100": -5.2
+"odds": -139.0,
+"p": 0.5532,
+"break_even": 0.5816,
+"edge": -0.0284,
+"ev_per_100": -4.9
 },
 "spread": {
 "pick": "IND",
-"line": 3.0,
+"line": 2.5,
 "odds": -112.0,
 "odds_assumed": false,
-"p": 0.5075,
+"p": 0.521,
 "break_even": 0.5283,
-"edge": -0.0208,
-"ev_per_100": -3.9
+"edge": -0.0073,
+"ev_per_100": -1.4
 },
 "alt": [
 {
 "team": "IND",
-"line": -7.0,
-"p": 0.1792,
-"fair_odds": 458
+"line": -7.5,
+"p": 0.1884,
+"fair_odds": 431
 },
 {
 "team": "IND",
-"line": -4.0,
-"p": 0.2502,
-"fair_odds": 300
+"line": -4.5,
+"p": 0.259,
+"fair_odds": 286
+},
+{
+"team": "IND",
+"line": -1.0,
+"p": 0.3737,
+"fair_odds": 168
 },
 {
 "team": "IND",
 "line": -0.5,
-"p": 0.3709,
-"fair_odds": 170
+"p": 0.3949,
+"fair_odds": 153
 },
 {
 "team": "IND",
-"line": 0.0,
-"p": 0.3841,
-"fair_odds": 160
-},
-{
-"team": "IND",
-"line": 6.0,
-"p": 0.6264,
+"line": 5.5,
+"p": 0.6269,
 "fair_odds": -168
 },
 {
 "team": "IND",
-"line": 6.5,
-"p": 0.6381,
-"fair_odds": -176
+"line": 6.0,
+"p": 0.6448,
+"fair_odds": -182
 },
 {
 "team": "IND",
-"line": 10.0,
-"p": 0.7394,
-"fair_odds": -284
+"line": 9.5,
+"p": 0.741,
+"fair_odds": -286
 },
 {
 "team": "IND",
-"line": 13.0,
-"p": 0.8072,
-"fair_odds": -419
+"line": 12.5,
+"p": 0.8048,
+"fair_odds": -412
 }
 ],
 "total": {
 "pick": "Under",
 "line": 41.5,
-"proj": 41.5,
-"odds": -110.0,
+"proj": 41.3,
+"odds": -106.0,
 "odds_assumed": false,
-"p": 0.5233,
-"break_even": 0.5238,
-"edge": -0.0005,
-"ev_per_100": -0.1,
+"p": 0.527,
+"break_even": 0.5146,
+"edge": 0.0125,
+"ev_per_100": 2.4,
 "range80": [
 26,
-60
+59
 ],
 "alt": [
 {
 "line": 31.5,
-"over": 0.777,
-"fair_over": -348,
-"fair_under": 348
+"over": 0.7718,
+"fair_over": -338,
+"fair_under": 338
 },
 {
 "line": 34.5,
-"over": 0.6907,
-"fair_over": -223,
-"fair_under": 223
+"over": 0.6824,
+"fair_over": -215,
+"fair_under": 215
 },
 {
 "line": 38.5,
-"over": 0.5721,
-"fair_over": -134,
-"fair_under": 134
+"over": 0.5676,
+"fair_over": -131,
+"fair_under": 131
 },
 {
 "line": 44.5,
-"over": 0.3791,
-"fair_over": 164,
-"fair_under": -164
+"over": 0.3754,
+"fair_over": 166,
+"fair_under": -166
 },
 {
 "line": 48.5,
-"over": 0.2748,
-"fair_over": 264,
-"fair_under": -264
+"over": 0.271,
+"fair_over": 269,
+"fair_under": -269
 },
 {
 "line": 51.5,
-"over": 0.2177,
-"fair_over": 359,
-"fair_under": -359
+"over": 0.2132,
+"fair_over": 369,
+"fair_under": -369
 }
 ]
 }
@@ -243818,7 +243897,7 @@
 "ou": {
 "pick": "Under",
 "line": 41.5,
-"proj": 41.5
+"proj": 41.3
 }
 }
 },
@@ -244011,6 +244090,21 @@
 "ats_home": true,
 "ou_pick": "Under",
 "total_line": 44.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.4233,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.4103,
+"p_stats": 0.4233,
+"spread_line": -3.0,
+"ml_home": 132.0,
+"ats_team": "WAS",
+"ats_home": true,
+"ou_pick": "Under",
+"total_line": 44.5
 }
 ],
 "frozen": {
@@ -244027,12 +244121,12 @@
 "surface": "grass",
 "div_game": 0,
 "early": {
-"p_home": 0.4294,
-"p_away": 0.5706,
+"p_home": 0.431,
+"p_away": 0.569,
 "pick": "HOU",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -244061,6 +244155,11 @@
 "logit": -0.1071
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0638
+},
+{
 "feature": "QB sack rate",
 "key": "d_qb_sack_rate",
 "logit": -0.0636
@@ -244069,11 +244168,6 @@
 "feature": "Opponent-adjusted offensive EPA/play",
 "key": "d_adj_off_off_epa",
 "logit": -0.0603
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0563
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -244098,7 +244192,7 @@
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": -0.0207
+"logit": -0.0217
 },
 {
 "feature": "Receiver separation (Next Gen Stats)",
@@ -244185,12 +244279,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.4316,
-"p_away": 0.5684,
+"p_home": 0.4233,
+"p_away": 0.5767,
 "pick": "HOU",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -244224,14 +244318,14 @@
 "logit": -0.0621
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0611
+},
+{
 "feature": "QB sack rate",
 "key": "d_qb_sack_rate",
 "logit": -0.0606
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0538
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -244259,13 +244353,13 @@
 "logit": 0.0237
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0211
-},
-{
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
+"logit": -0.02
+},
+{
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
 "logit": -0.019
 },
 {
@@ -244362,48 +244456,50 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 53.5,
-"wind_mph": 8.4,
-"gust_mph": 17.2,
-"pop_pct": 2,
+"temp_f": 57.1,
+"wind_mph": 8.833333333333334,
+"gust_mph": 21.0,
+"pop_pct": 1,
 "valid_for": "2026-12-13T18:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
-"margin": -1.9,
-"total": 44.7,
+"margin": -2.3,
+"total": 44.6,
 "home": 21,
 "away": 23,
 "adjusted": false
 },
 "market": {
-"home_moneyline": 125.0,
-"away_moneyline": -148.0,
-"p_home_devig": 0.4269,
-"spread_line": -2.5,
+"home_moneyline": 132.0,
+"away_moneyline": -157.0,
+"p_home_devig": 0.4137,
+"spread_line": -3.0,
 "total_line": 44.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": 2.5,
-"cur_spread_home": 2.5,
+"cur_spread_home": 3.0,
 "open_p_home": 0.4573,
-"cur_p_home": 0.4269,
+"cur_p_home": 0.4137,
 "open_ml": [
 110.0,
 -130.0
 ],
 "cur_ml": [
-125.0,
--148.0
+132.0,
+-157.0
 ],
 "total_open": 44.5,
 "total": 44.5,
 "provider": "Draft Kings",
-"flags": [],
+"flags": [
+"Crossed the key number 3"
+],
 "moves": [
 {
 "t": "2026-12-04T07:59:24+00:00",
@@ -244484,12 +244580,74 @@
 "ml_away": -148.0,
 "total": 44.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": 3.0,
+"ml_home": 132.0,
+"ml_away": -157.0,
+"total": 44.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "HOU",
+"name": "Aireontae Ersery",
+"pos": "OT",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "HOU",
+"name": "Trent Brown",
+"pos": "OT",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "HOU",
+"name": "Jake Hansen",
+"pos": "LB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "WAS",
+"name": "Lucas Patrick",
+"pos": "G",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "WAS",
+"name": "Jayden Daniels",
+"pos": "QB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "WAS",
+"name": "Frankie Luvu",
+"pos": "LB",
+"status": "Questionable",
+"prev": null,
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
 {
 "team": "HOU",
 "name": "Jake Hansen",
@@ -244543,60 +244701,6 @@
 "prev": "Cleared",
 "seen": "2026-12-08T00:42:55+00:00",
 "starter": true
-},
-{
-"team": "HOU",
-"name": "Danielle Hunter",
-"pos": "DE",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "HOU",
-"name": "Kayshon Boutte",
-"pos": "WR",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": false
-},
-{
-"team": "WAS",
-"name": "Luke McCaffrey",
-"pos": "WR",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "HOU",
-"name": "Aireontae Ersery",
-"pos": "OT",
-"status": "Questionable",
-"prev": "Cleared",
-"seen": "2026-12-07T08:01:34+00:00",
-"starter": true
-},
-{
-"team": "HOU",
-"name": "Jake Hansen",
-"pos": "LB",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-07T08:01:34+00:00",
-"starter": true
-},
-{
-"team": "HOU",
-"name": "Blake Fisher",
-"pos": "OT",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-07T02:37:03+00:00",
-"starter": false
 }
 ],
 "baseline_only": false
@@ -244650,8 +244754,8 @@
 "ngs_yacoe": -0.23998467058456255,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 3.0,
-"inj_names_out": "Antonio Williams (WR, out); Ale Kaho (LB, injured reserve)",
+"inj_starters_q": 4.0,
+"inj_names_out": "",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -244707,7 +244811,7 @@
 "ngs_yacoe": 0.5223124873703807,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 4.0,
+"inj_starters_q": 3.0,
 "inj_names_out": "",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
@@ -244717,12 +244821,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.4316,
-"p_away": 0.5684,
+"p_home": 0.4233,
+"p_away": 0.5767,
 "pick": "HOU",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -244756,14 +244860,14 @@
 "logit": -0.0621
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0611
+},
+{
 "feature": "QB sack rate",
 "key": "d_qb_sack_rate",
 "logit": -0.0606
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0538
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -244791,13 +244895,13 @@
 "logit": 0.0237
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0211
-},
-{
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
+"logit": -0.02
+},
+{
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
 "logit": -0.019
 },
 {
@@ -244894,23 +244998,23 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.4274,
-"p_away": 0.5726,
+"p_home": 0.4103,
+"p_away": 0.5897,
 "pick": "HOU",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market point spread",
 "key": "mkt_spread",
-"logit": -0.3285
+"logit": -0.3686
 },
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": -0.2881
+"logit": -0.3182
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -244930,23 +245034,23 @@
 ]
 },
 "latest": {
-"p_home": 0.4274,
-"p_away": 0.5726,
+"p_home": 0.4103,
+"p_away": 0.5897,
 "pick": "HOU",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market point spread",
 "key": "mkt_spread",
-"logit": -0.3285
+"logit": -0.3686
 },
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": -0.2881
+"logit": -0.3182
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -244968,88 +245072,88 @@
 "latest_type": "crunch",
 "ats": {
 "team": "WAS",
-"line": 2.5,
-"edge": 0.6
+"line": 3.0,
+"edge": 0.7
 },
 "value": {
 "moneyline": {
 "pick": "HOU",
-"odds": -148.0,
-"p": 0.5726,
-"break_even": 0.5968,
-"edge": -0.0242,
-"ev_per_100": -4.1
+"odds": -157.0,
+"p": 0.5897,
+"break_even": 0.6109,
+"edge": -0.0212,
+"ev_per_100": -3.5
 },
 "spread": {
 "pick": "WAS",
-"line": 2.5,
-"odds": -101.0,
+"line": 3.0,
+"odds": -109.0,
 "odds_assumed": false,
-"p": 0.5248,
-"break_even": 0.5025,
-"edge": 0.0223,
-"ev_per_100": 4.4
+"p": 0.5288,
+"break_even": 0.5215,
+"edge": 0.0073,
+"ev_per_100": 1.4
 },
 "alt": [
 {
 "team": "WAS",
-"line": -7.5,
-"p": 0.2125,
-"fair_odds": 371
+"line": -7.0,
+"p": 0.2085,
+"fair_odds": 380
 },
 {
 "team": "WAS",
-"line": -4.5,
-"p": 0.2875,
-"fair_odds": 248
-},
-{
-"team": "WAS",
-"line": -1.0,
-"p": 0.3824,
-"fair_odds": 162
+"line": -4.0,
+"p": 0.2829,
+"fair_odds": 253
 },
 {
 "team": "WAS",
 "line": -0.5,
-"p": 0.4009,
+"p": 0.3889,
+"fair_odds": 157
+},
+{
+"team": "WAS",
+"line": 0.0,
+"p": 0.4016,
 "fair_odds": 149
 },
 {
 "team": "WAS",
-"line": 5.5,
-"p": 0.6351,
-"fair_odds": -174
-},
-{
-"team": "WAS",
 "line": 6.0,
-"p": 0.6604,
-"fair_odds": -194
+"p": 0.6449,
+"fair_odds": -182
 },
 {
 "team": "WAS",
-"line": 9.5,
-"p": 0.7613,
-"fair_odds": -319
+"line": 6.5,
+"p": 0.6577,
+"fair_odds": -192
 },
 {
 "team": "WAS",
-"line": 12.5,
-"p": 0.8273,
-"fair_odds": -479
+"line": 10.0,
+"p": 0.7693,
+"fair_odds": -334
+},
+{
+"team": "WAS",
+"line": 13.0,
+"p": 0.833,
+"fair_odds": -499
 }
 ],
 "total": {
 "pick": "Under",
 "line": 44.5,
-"proj": 44.7,
+"proj": 44.6,
 "odds": -106.0,
 "odds_assumed": false,
-"p": 0.5135,
+"p": 0.518,
 "break_even": 0.5146,
-"edge": -0.001,
-"ev_per_100": -0.2,
+"edge": 0.0035,
+"ev_per_100": 0.7,
 "range80": [
 29,
 63
@@ -245057,39 +245161,39 @@
 "alt": [
 {
 "line": 34.5,
-"over": 0.78,
-"fair_over": -355,
-"fair_under": 355
+"over": 0.7793,
+"fair_over": -353,
+"fair_under": 353
 },
 {
 "line": 37.5,
-"over": 0.6974,
-"fair_over": -231,
-"fair_under": 231
+"over": 0.6929,
+"fair_over": -226,
+"fair_under": 226
 },
 {
 "line": 41.5,
-"over": 0.5788,
-"fair_over": -137,
-"fair_under": 137
+"over": 0.5751,
+"fair_over": -135,
+"fair_under": 135
 },
 {
 "line": 47.5,
-"over": 0.3859,
-"fair_over": 159,
-"fair_under": -159
+"over": 0.3844,
+"fair_over": 160,
+"fair_under": -160
 },
 {
 "line": 51.5,
-"over": 0.2778,
-"fair_over": 260,
-"fair_under": -260
+"over": 0.277,
+"fair_over": 261,
+"fair_under": -261
 },
 {
 "line": 54.5,
-"over": 0.2215,
-"fair_over": 352,
-"fair_under": -352
+"over": 0.22,
+"fair_over": 355,
+"fair_under": -355
 }
 ]
 }
@@ -245097,7 +245201,7 @@
 "ou": {
 "pick": "Under",
 "line": 44.5,
-"proj": 44.7
+"proj": 44.6
 }
 }
 },
@@ -245290,6 +245394,21 @@
 "ats_home": true,
 "ou_pick": "Over",
 "total_line": 43.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.4751,
+"model_version": "v2.0.0",
+"weather_status": "roofed",
+"p_crunch": 0.6048,
+"p_stats": 0.4751,
+"spread_line": 3.0,
+"ml_home": -160.0,
+"ats_team": "LV",
+"ats_home": true,
+"ou_pick": "Over",
+"total_line": 43.5
 }
 ],
 "frozen": {
@@ -245309,9 +245428,9 @@
 "p_home": 0.4753,
 "p_away": 0.5247,
 "pick": "LAC",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -245464,12 +245583,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.4801,
-"p_away": 0.5199,
+"p_home": 0.4751,
+"p_away": 0.5249,
 "pick": "LAC",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -245531,6 +245650,11 @@
 "feature": "Explosive plays gained vs allowed",
 "key": "d_explosive_edge",
 "logit": -0.0237
+},
+{
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": -0.019
 },
 {
 "feature": "QB sack rate",
@@ -245598,11 +245722,6 @@
 "logit": 0.0015
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0011
-},
-{
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
 "logit": -0.001
@@ -245644,32 +245763,32 @@
 "summary": "Roofed stadium; weather not a factor."
 },
 "score": {
-"margin": 3.2,
+"margin": 3.3,
 "total": 44.5,
 "home": 26,
 "away": 25,
 "adjusted": true
 },
 "market": {
-"home_moneyline": -158.0,
-"away_moneyline": 133.0,
-"p_home_devig": 0.588,
+"home_moneyline": -160.0,
+"away_moneyline": 135.0,
+"p_home_devig": 0.5912,
 "spread_line": 3.0,
 "total_line": 43.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": 5.5,
 "cur_spread_home": -3.0,
 "open_p_home": 0.3194,
-"cur_p_home": 0.588,
+"cur_p_home": 0.5912,
 "open_ml": [
 200.0,
 -245.0
 ],
 "cur_ml": [
--158.0,
-133.0
+-160.0,
+135.0
 ],
 "total_open": 43.5,
 "total": 43.5,
@@ -245751,12 +245870,47 @@
 "ml_away": 133.0,
 "total": 43.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": -3.0,
+"ml_home": -160.0,
+"ml_away": 135.0,
+"total": 43.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "LAC",
+"name": "Logan Taylor",
+"pos": "G",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "LV",
+"name": "Tonka Hemingway",
+"pos": "DT",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "LV",
+"name": "Maxx Crosby",
+"pos": "DE",
+"status": "Questionable",
+"prev": null,
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
 {
 "team": "LAC",
 "name": "Daiyan Henley",
@@ -245837,33 +245991,6 @@
 "prev": "Cleared",
 "seen": "2026-12-08T00:42:55+00:00",
 "starter": true
-},
-{
-"team": "LAC",
-"name": "Bud Dupree",
-"pos": "LB",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": false
-},
-{
-"team": "LAC",
-"name": "Daiyan Henley",
-"pos": "LB",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": true
-},
-{
-"team": "LAC",
-"name": "Justin Herbert",
-"pos": "QB",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": true
 }
 ],
 "baseline_only": false
@@ -245918,7 +246045,7 @@
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
 "inj_starters_q": 3.0,
-"inj_names_out": "",
+"inj_names_out": "Jackson Powers-Johnson (G, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -245974,8 +246101,8 @@
 "ngs_yacoe": 0.04167399704185411,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 3.0,
-"inj_names_out": "Kimani Vidal (RB, doubtful)",
+"inj_starters_q": 2.0,
+"inj_names_out": "",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -245984,12 +246111,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.4801,
-"p_away": 0.5199,
+"p_home": 0.4751,
+"p_away": 0.5249,
 "pick": "LAC",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -246051,6 +246178,11 @@
 "feature": "Explosive plays gained vs allowed",
 "key": "d_explosive_edge",
 "logit": -0.0237
+},
+{
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": -0.019
 },
 {
 "feature": "QB sack rate",
@@ -246118,11 +246250,6 @@
 "logit": 0.0015
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0011
-},
-{
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
 "logit": -0.001
@@ -246161,12 +246288,12 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.603,
-"p_away": 0.397,
+"p_home": 0.6048,
+"p_away": 0.3952,
 "pick": "LV",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -246177,7 +246304,7 @@
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": 0.0744
+"logit": 0.0819
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -246197,12 +246324,12 @@
 ]
 },
 "latest": {
-"p_home": 0.603,
-"p_away": 0.397,
+"p_home": 0.6048,
+"p_away": 0.3952,
 "pick": "LV",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -246213,7 +246340,7 @@
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": 0.0744
+"logit": 0.0819
 },
 {
 "feature": "Opponent-adjusted defensive EPA/play",
@@ -246236,87 +246363,87 @@
 "ats": {
 "team": "LV",
 "line": -3.0,
-"edge": 0.2
+"edge": 0.3
 },
 "value": {
 "moneyline": {
 "pick": "LV",
-"odds": -158.0,
-"p": 0.603,
-"break_even": 0.6124,
-"edge": -0.0094,
-"ev_per_100": -1.5
+"odds": -160.0,
+"p": 0.6048,
+"break_even": 0.6154,
+"edge": -0.0106,
+"ev_per_100": -1.7
 },
 "spread": {
 "pick": "LV",
 "line": -3.0,
 "odds": -102.0,
 "odds_assumed": false,
-"p": 0.5039,
+"p": 0.5103,
 "break_even": 0.505,
-"edge": -0.001,
-"ev_per_100": -0.2
+"edge": 0.0054,
+"ev_per_100": 1.1
 },
 "alt": [
 {
 "team": "LV",
 "line": -13.0,
-"p": 0.1989,
-"fair_odds": 403
+"p": 0.2008,
+"fair_odds": 398
 },
 {
 "team": "LV",
 "line": -10.0,
-"p": 0.2681,
-"fair_odds": 273
+"p": 0.2712,
+"fair_odds": 269
 },
 {
 "team": "LV",
 "line": -6.5,
-"p": 0.3731,
-"fair_odds": 168
+"p": 0.3761,
+"fair_odds": 166
 },
 {
 "team": "LV",
 "line": -6.0,
-"p": 0.3856,
-"fair_odds": 159
+"p": 0.3887,
+"fair_odds": 157
 },
 {
 "team": "LV",
 "line": 0.0,
-"p": 0.6263,
-"fair_odds": -168
+"p": 0.6309,
+"fair_odds": -171
 },
 {
 "team": "LV",
 "line": 0.5,
-"p": 0.6389,
-"fair_odds": -177
+"p": 0.6434,
+"fair_odds": -180
 },
 {
 "team": "LV",
 "line": 4.0,
-"p": 0.7581,
-"fair_odds": -313
+"p": 0.7625,
+"fair_odds": -321
 },
 {
 "team": "LV",
 "line": 7.0,
-"p": 0.8258,
-"fair_odds": -474
+"p": 0.8272,
+"fair_odds": -479
 }
 ],
 "total": {
 "pick": "Over",
 "line": 43.5,
 "proj": 44.5,
-"odds": -110.0,
+"odds": -104.0,
 "odds_assumed": false,
 "p": 0.5128,
-"break_even": 0.5238,
-"edge": -0.011,
-"ev_per_100": -2.1,
+"break_even": 0.5098,
+"edge": 0.003,
+"ev_per_100": 0.6,
 "range80": [
 29,
 63
@@ -246557,6 +246684,21 @@
 "ats_home": true,
 "ou_pick": "Over",
 "total_line": 40.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.7085,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.6914,
+"p_stats": 0.7085,
+"spread_line": 7.0,
+"ml_home": -332.0,
+"ats_team": "NYG",
+"ats_home": false,
+"ou_pick": "Under",
+"total_line": 40.5
 }
 ],
 "frozen": {
@@ -246573,12 +246715,12 @@
 "surface": "fieldturf",
 "div_game": 0,
 "early": {
-"p_home": 0.6881,
-"p_away": 0.3119,
+"p_home": 0.7016,
+"p_away": 0.2984,
 "pick": "SEA",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -246602,6 +246744,11 @@
 "logit": 0.0727
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.072
+},
+{
 "feature": "QB time to throw (Next Gen Stats)",
 "key": "d_ngs_ttt",
 "logit": 0.0582
@@ -246612,9 +246759,9 @@
 "logit": -0.051
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": -0.0486
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": -0.0494
 },
 {
 "feature": "Field-goal accuracy",
@@ -246647,6 +246794,11 @@
 "logit": 0.0275
 },
 {
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0231
+},
+{
 "feature": "Receiver separation (Next Gen Stats)",
 "key": "d_ngs_sep",
 "logit": 0.0151
@@ -246657,24 +246809,9 @@
 "logit": 0.0143
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": -0.0133
-},
-{
 "feature": "Opponent-adjusted offensive EPA/play",
 "key": "d_adj_off_off_epa",
 "logit": 0.007
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0062
-},
-{
-"feature": "Cold at kickoff (below 45\u00b0F)",
-"key": "wx_cold",
-"logit": 0.0056
 },
 {
 "feature": "Field-goal accuracy 40+ yds",
@@ -246717,6 +246854,11 @@
 "logit": 0.0017
 },
 {
+"feature": "Cold at kickoff (below 45\u00b0F)",
+"key": "wx_cold",
+"logit": 0.0013
+},
+{
 "feature": "QB change from last game",
 "key": "d_qb_change",
 "logit": 0.0011
@@ -246731,12 +246873,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.6911,
-"p_away": 0.3089,
+"p_home": 0.7085,
+"p_away": 0.2915,
 "pick": "SEA",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -246760,6 +246902,11 @@
 "logit": 0.077
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0688
+},
+{
 "feature": "QB time to throw (Next Gen Stats)",
 "key": "d_ngs_ttt",
 "logit": 0.0552
@@ -246775,9 +246922,14 @@
 "logit": -0.0486
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": -0.0465
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": -0.0455
+},
+{
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": 0.0412
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -246805,9 +246957,9 @@
 "logit": 0.0276
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0211
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0219
 },
 {
 "feature": "Receiver separation (Next Gen Stats)",
@@ -246820,19 +246972,9 @@
 "logit": 0.0128
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": -0.0123
-},
-{
 "feature": "Opponent-adjusted offensive EPA/play",
 "key": "d_adj_off_off_epa",
 "logit": 0.0072
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0059
 },
 {
 "feature": "Field-goal accuracy 40+ yds",
@@ -246843,11 +246985,6 @@
 "feature": "Yards after catch over expected (Next Gen Stats)",
 "key": "d_ngs_yacoe",
 "logit": 0.0049
-},
-{
-"feature": "Cold at kickoff (below 45\u00b0F)",
-"key": "wx_cold",
-"logit": 0.0045
 },
 {
 "feature": "Starters out/doubtful",
@@ -246868,6 +247005,11 @@
 "feature": "Home-field advantage",
 "key": "home_adv",
 "logit": 0.0015
+},
+{
+"feature": "Cold at kickoff (below 45\u00b0F)",
+"key": "wx_cold",
+"logit": 0.0011
 },
 {
 "feature": "QB interception rate",
@@ -246908,43 +247050,43 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 42.56666666666667,
-"wind_mph": 2.3666666666666667,
-"gust_mph": 6.3,
-"pop_pct": 32,
+"temp_f": 43.199999999999996,
+"wind_mph": 9.3,
+"gust_mph": 25.5,
+"pop_pct": 39,
 "valid_for": "2026-12-13T21:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
-"margin": 7.1,
-"total": 42.3,
-"home": 25,
-"away": 18,
+"margin": 6.9,
+"total": 41.0,
+"home": 24,
+"away": 17,
 "adjusted": false
 },
 "market": {
-"home_moneyline": -343.0,
-"away_moneyline": 276.0,
-"p_home_devig": 0.7443,
+"home_moneyline": -332.0,
+"away_moneyline": 268.0,
+"p_home_devig": 0.7388,
 "spread_line": 7.0,
 "total_line": 40.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": -7.5,
 "cur_spread_home": -7.0,
 "open_p_home": 0.7478,
-"cur_p_home": 0.7443,
+"cur_p_home": 0.7388,
 "open_ml": [
 -355.0,
 280.0
 ],
 "cur_ml": [
--343.0,
-276.0
+-332.0,
+268.0
 ],
 "total_open": 45.5,
 "total": 40.5,
@@ -247038,12 +247180,47 @@
 "ml_away": 276.0,
 "total": 40.5,
 "provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": -7.0,
+"ml_home": -332.0,
+"ml_away": 268.0,
+"total": 40.5,
+"provider": "Draft Kings"
 }
 ],
 "note": "Movement is open-to-current from the sportsbook ESPN shows. It shows where the line went, not who bet; betting-split (\"sharp money\") data is not available from a free source."
 },
 "injury_news": {
 "items": [
+{
+"team": "NYG",
+"name": "Malik Nabers",
+"pos": "WR",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NYG",
+"name": "Jermaine Eluemunor",
+"pos": "OT",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "NYG",
+"name": "Francis Mauigoa",
+"pos": "OT",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
 {
 "team": "NYG",
 "name": "Cam Skattebo",
@@ -247124,33 +247301,6 @@
 "prev": null,
 "seen": "2026-12-08T00:42:55+00:00",
 "starter": false
-},
-{
-"team": "NYG",
-"name": "Dru Phillips",
-"pos": "CB",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-07T02:37:03+00:00",
-"starter": true
-},
-{
-"team": "NYG",
-"name": "Dru Phillips",
-"pos": "CB",
-"status": "Questionable",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": true
-},
-{
-"team": "NYG",
-"name": "Cam Skattebo",
-"pos": "RB",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": true
 }
 ],
 "baseline_only": false
@@ -247175,7 +247325,7 @@
 "qb_sack_rate": 0.08127600673937621,
 "qb_db_hist": 403.0,
 "qb_change": 0.0,
-"qb_blitz_epa": -0.014737211755136228,
+"qb_blitz_epa": 0.012015859469394062,
 "third_rate": 0.38415441268024997,
 "rz_td_rate": 0.6177540036755054,
 "fg_rate": 0.8641037887973089,
@@ -247185,9 +247335,9 @@
 "pen_per_game": 6.666666666666667,
 "sack_rate_off": 0.07882370485812387,
 "sack_rate_def": 0.0692335286999759,
-"blitz_rate_def": 0.21495327102803738,
-"pa_rate": 0.2436548223350254,
-"motion_rate": 0.4856770833333333,
+"blitz_rate_def": 0.2523364485981308,
+"pa_rate": 0.25888324873096447,
+"motion_rate": 0.5299479166666666,
 "pace": 22.079510703363916,
 "pass_oe": -6.1577351832591205,
 "fourth_go_rate": 1.1666666666666667,
@@ -247205,7 +247355,7 @@
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
 "inj_starters_q": 2.0,
-"inj_names_out": "Jadarian Price (RB, out); Anthony Bradford (G, out); Drew Lock (QB, injured reserve)",
+"inj_names_out": "Jadarian Price (RB, injured reserve); Anthony Bradford (G, injured reserve); Drew Lock (QB, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -247261,7 +247411,7 @@
 "ngs_yacoe": 1.1454844655522018,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 3.0,
+"inj_starters_q": 4.0,
 "inj_names_out": "Tyrone Tracy Jr. (RB, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
@@ -247271,12 +247421,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.6911,
-"p_away": 0.3089,
+"p_home": 0.7085,
+"p_away": 0.2915,
 "pick": "SEA",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -247300,6 +247450,11 @@
 "logit": 0.077
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0688
+},
+{
 "feature": "QB time to throw (Next Gen Stats)",
 "key": "d_ngs_ttt",
 "logit": 0.0552
@@ -247315,9 +247470,14 @@
 "logit": -0.0486
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": -0.0465
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": -0.0455
+},
+{
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": 0.0412
 },
 {
 "feature": "Pass protection vs pass rush",
@@ -247345,9 +247505,9 @@
 "logit": 0.0276
 },
 {
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0211
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0219
 },
 {
 "feature": "Receiver separation (Next Gen Stats)",
@@ -247360,19 +247520,9 @@
 "logit": 0.0128
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": -0.0123
-},
-{
 "feature": "Opponent-adjusted offensive EPA/play",
 "key": "d_adj_off_off_epa",
 "logit": 0.0072
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0059
 },
 {
 "feature": "Field-goal accuracy 40+ yds",
@@ -247383,11 +247533,6 @@
 "feature": "Yards after catch over expected (Next Gen Stats)",
 "key": "d_ngs_yacoe",
 "logit": 0.0049
-},
-{
-"feature": "Cold at kickoff (below 45\u00b0F)",
-"key": "wx_cold",
-"logit": 0.0045
 },
 {
 "feature": "Starters out/doubtful",
@@ -247408,6 +247553,11 @@
 "feature": "Home-field advantage",
 "key": "home_adv",
 "logit": 0.0015
+},
+{
+"feature": "Cold at kickoff (below 45\u00b0F)",
+"key": "wx_cold",
+"logit": 0.0011
 },
 {
 "feature": "QB interception rate",
@@ -247448,18 +247598,18 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.6949,
-"p_away": 0.3051,
+"p_home": 0.6914,
+"p_away": 0.3086,
 "pick": "SEA",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": 0.472
+"logit": 0.4559
 },
 {
 "feature": "Betting market point spread",
@@ -247484,18 +247634,18 @@
 ]
 },
 "latest": {
-"p_home": 0.6949,
-"p_away": 0.3051,
+"p_home": 0.6914,
+"p_away": 0.3086,
 "pick": "SEA",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": 0.472
+"logit": 0.4559
 },
 {
 "feature": "Betting market point spread",
@@ -247521,137 +247671,137 @@
 },
 "latest_type": "crunch",
 "ats": {
-"team": "SEA",
-"line": -7.0,
+"team": "NYG",
+"line": 7.0,
 "edge": 0.1
 },
 "value": {
 "moneyline": {
 "pick": "SEA",
-"odds": -343.0,
-"p": 0.6949,
-"break_even": 0.7743,
-"edge": -0.0794,
-"ev_per_100": -10.3
+"odds": -332.0,
+"p": 0.6914,
+"break_even": 0.7685,
+"edge": -0.0771,
+"ev_per_100": -10.0
 },
 "spread": {
-"pick": "SEA",
-"line": -7.0,
-"odds": -114.0,
+"pick": "NYG",
+"line": 7.0,
+"odds": -108.0,
 "odds_assumed": false,
-"p": 0.5,
-"break_even": 0.5327,
-"edge": -0.0327,
-"ev_per_100": -6.1
+"p": 0.5075,
+"break_even": 0.5192,
+"edge": -0.0117,
+"ev_per_100": -2.3
 },
 "alt": [
 {
-"team": "SEA",
-"line": -17.0,
-"p": 0.1968,
-"fair_odds": 408
+"team": "NYG",
+"line": -3.0,
+"p": 0.1792,
+"fair_odds": 458
 },
 {
-"team": "SEA",
-"line": -14.0,
-"p": 0.2655,
-"fair_odds": 277
+"team": "NYG",
+"line": 0.0,
+"p": 0.2502,
+"fair_odds": 300
 },
 {
-"team": "SEA",
-"line": -10.5,
+"team": "NYG",
+"line": 3.5,
 "p": 0.3709,
 "fair_odds": 170
 },
 {
-"team": "SEA",
-"line": -10.0,
-"p": 0.3824,
-"fair_odds": 162
+"team": "NYG",
+"line": 4.0,
+"p": 0.3841,
+"fair_odds": 160
 },
 {
-"team": "SEA",
-"line": -4.0,
-"p": 0.6233,
-"fair_odds": -165
+"team": "NYG",
+"line": 10.0,
+"p": 0.6264,
+"fair_odds": -168
 },
 {
-"team": "SEA",
-"line": -3.5,
-"p": 0.6351,
-"fair_odds": -174
+"team": "NYG",
+"line": 10.5,
+"p": 0.6381,
+"fair_odds": -176
 },
 {
-"team": "SEA",
-"line": 0.0,
-"p": 0.7558,
-"fair_odds": -309
+"team": "NYG",
+"line": 14.0,
+"p": 0.7394,
+"fair_odds": -284
 },
 {
-"team": "SEA",
-"line": 3.0,
-"p": 0.824,
-"fair_odds": -468
+"team": "NYG",
+"line": 17.0,
+"p": 0.8072,
+"fair_odds": -419
 }
 ],
 "total": {
-"pick": "Over",
+"pick": "Under",
 "line": 40.5,
-"proj": 42.3,
-"odds": -110.0,
+"proj": 41.0,
+"odds": -115.0,
 "odds_assumed": false,
-"p": 0.5368,
-"break_even": 0.5238,
-"edge": 0.013,
-"ev_per_100": 2.5,
+"p": 0.5053,
+"break_even": 0.5349,
+"edge": -0.0296,
+"ev_per_100": -5.5,
 "range80": [
-27,
-60
+25,
+59
 ],
 "alt": [
 {
 "line": 30.5,
-"over": 0.8221,
-"fair_over": -462,
-"fair_under": 462
+"over": 0.7913,
+"fair_over": -379,
+"fair_under": 379
 },
 {
 "line": 33.5,
-"over": 0.747,
-"fair_over": -295,
-"fair_under": 295
+"over": 0.711,
+"fair_over": -246,
+"fair_under": 246
 },
 {
 "line": 37.5,
-"over": 0.6254,
-"fair_over": -167,
-"fair_under": 167
+"over": 0.5818,
+"fair_over": -139,
+"fair_under": 139
 },
 {
 "line": 43.5,
-"over": 0.4407,
-"fair_over": 127,
-"fair_under": -127
+"over": 0.4002,
+"fair_over": 150,
+"fair_under": -150
 },
 {
 "line": 47.5,
-"over": 0.3116,
-"fair_over": 221,
-"fair_under": -221
+"over": 0.2845,
+"fair_over": 251,
+"fair_under": -251
 },
 {
 "line": 50.5,
-"over": 0.2508,
-"fair_over": 299,
-"fair_under": -299
+"over": 0.226,
+"fair_over": 343,
+"fair_under": -343
 }
 ]
 }
 },
 "ou": {
-"pick": "Over",
+"pick": "Under",
 "line": 40.5,
-"proj": 42.3
+"proj": 41.0
 }
 }
 },
@@ -247844,6 +247994,21 @@
 "ats_home": true,
 "ou_pick": "Over",
 "total_line": 46.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.6624,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.7229,
+"p_stats": 0.6624,
+"spread_line": 5.5,
+"ml_home": -269.0,
+"ats_team": "SF",
+"ats_home": true,
+"ou_pick": "Over",
+"total_line": 46.5
 }
 ],
 "frozen": {
@@ -247860,12 +248025,12 @@
 "surface": "grass",
 "div_game": 1,
 "early": {
-"p_home": 0.6792,
-"p_away": 0.3208,
+"p_home": 0.6669,
+"p_away": 0.3331,
 "pick": "SF",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -247899,11 +248064,6 @@
 "logit": 0.0787
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0441
-},
-{
 "feature": "QB completion % over expected",
 "key": "d_qb_cpoe",
 "logit": 0.0438
@@ -247929,24 +248089,24 @@
 "logit": 0.0285
 },
 {
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.0281
+},
+{
 "feature": "Explosive plays gained vs allowed",
 "key": "d_explosive_edge",
 "logit": 0.0261
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": -0.0243
+},
+{
 "feature": "Pass protection vs pass rush",
 "key": "d_pp_vs_rush",
 "logit": -0.0155
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0117
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": 0.0115
 },
 {
 "feature": "Cold at kickoff (below 45\u00b0F)",
@@ -247967,6 +248127,11 @@
 "feature": "Receiver separation (Next Gen Stats)",
 "key": "d_ngs_sep",
 "logit": -0.0075
+},
+{
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": 0.0073
 },
 {
 "feature": "Field-goal accuracy 40+ yds",
@@ -248018,23 +248183,18 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.7129,
-"p_away": 0.2871,
+"p_home": 0.6624,
+"p_away": 0.3376,
 "pick": "SF",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
 "feature": "QB time to throw (Next Gen Stats)",
 "key": "d_ngs_ttt",
 "logit": 0.1978
-},
-{
-"feature": "Starters out/doubtful",
-"key": "d_inj_starters_out",
-"logit": 0.179
 },
 {
 "feature": "QB EPA per dropback (trailing ~400 dropbacks)",
@@ -248072,11 +248232,6 @@
 "logit": 0.0408
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0406
-},
-{
 "feature": "Yards after catch over expected (Next Gen Stats)",
 "key": "d_ngs_yacoe",
 "logit": 0.0403
@@ -248085,6 +248240,11 @@
 "feature": "QB completion % over expected",
 "key": "d_qb_cpoe",
 "logit": 0.0324
+},
+{
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.0259
 },
 {
 "feature": "Takeaways per game",
@@ -248097,19 +248257,14 @@
 "logit": 0.0245
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": -0.0232
+},
+{
 "feature": "Pass protection vs pass rush",
 "key": "d_pp_vs_rush",
 "logit": -0.0134
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0112
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": 0.0109
 },
 {
 "feature": "QB sack rate",
@@ -248132,9 +248287,19 @@
 "logit": -0.0071
 },
 {
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": 0.0069
+},
+{
 "feature": "Field-goal accuracy 40+ yds",
 "key": "d_fg_long_rate",
 "logit": -0.0044
+},
+{
+"feature": "Starters out/doubtful",
+"key": "d_inj_starters_out",
+"logit": -0.0036
 },
 {
 "feature": "Cold vs visiting dome team",
@@ -248195,19 +248360,19 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 59.166666666666664,
-"wind_mph": 5.833333333333333,
-"gust_mph": 8.3,
+"temp_f": 55.13333333333333,
+"wind_mph": 3.766666666666667,
+"gust_mph": 5.1,
 "pop_pct": 1,
 "valid_for": "2026-12-13T21:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
 "margin": 6.7,
-"total": 48.4,
+"total": 48.8,
 "home": 28,
 "away": 21,
 "adjusted": false
@@ -248218,7 +248383,7 @@
 "p_home_devig": 0.7006,
 "spread_line": 5.5,
 "total_line": 46.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": 1.5,
@@ -248306,18 +248471,72 @@
 "items": [
 {
 "team": "LA",
-"name": "Coleman Shelton",
-"pos": "C",
+"name": "Kam Curl",
+"pos": "S",
 "status": "Questionable",
-"prev": "Out",
-"seen": "2026-12-08T22:35:42+00:00",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
 "starter": true
 },
 {
 "team": "LA",
-"name": "Ethan Evans",
-"pos": "P",
-"status": "Injured Reserve",
+"name": "Coleman Shelton",
+"pos": "C",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "LA",
+"name": "Omar Speights",
+"pos": "LB",
+"status": "Cleared",
+"prev": "Doubtful",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "SF",
+"name": "Mike Evans",
+"pos": "WR",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "SF",
+"name": "Upton Stout",
+"pos": "CB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "SF",
+"name": "Deebo Samuel Sr.",
+"pos": "WR",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "SF",
+"name": "Dominick Puni",
+"pos": "G",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "LA",
+"name": "Coleman Shelton",
+"pos": "C",
+"status": "Questionable",
 "prev": "Out",
 "seen": "2026-12-08T22:35:42+00:00",
 "starter": true
@@ -248356,60 +248575,6 @@
 "status": "Cleared",
 "prev": "Questionable",
 "seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "LA",
-"name": "Ethan Evans",
-"pos": "P",
-"status": "Out",
-"prev": "Questionable",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "LA",
-"name": "Omar Speights",
-"pos": "LB",
-"status": "Doubtful",
-"prev": null,
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": true
-},
-{
-"team": "SF",
-"name": "C.J. West",
-"pos": "DT",
-"status": "Out",
-"prev": "Questionable",
-"seen": "2026-12-08T00:42:55+00:00",
-"starter": false
-},
-{
-"team": "SF",
-"name": "Malik Mustapha",
-"pos": "S",
-"status": "Out",
-"prev": "Questionable",
-"seen": "2026-12-07T02:37:03+00:00",
-"starter": false
-},
-{
-"team": "LA",
-"name": "Coleman Shelton",
-"pos": "C",
-"status": "Cleared",
-"prev": "Out",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": true
-},
-{
-"team": "SF",
-"name": "Mike Evans",
-"pos": "WR",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-06T19:29:55+00:00",
 "starter": true
 }
 ],
@@ -248465,7 +248630,7 @@
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
 "inj_starters_q": 2.0,
-"inj_names_out": "C.J. West (DT, out); Malik Mustapha (S, injured reserve); De'Zhaun Stribling (WR, injured reserve)",
+"inj_names_out": "C.J. West (DT, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -248520,9 +248685,9 @@
 "ngs_sep": 3.0627065860277574,
 "ngs_yacoe": 0.8471127059331578,
 "inj_available": 1.0,
-"inj_starters_out": 2.0,
+"inj_starters_out": 0.0,
 "inj_starters_q": 2.0,
-"inj_names_out": "Ethan Evans (P, injured reserve, starter); Omar Speights (LB, doubtful, starter)",
+"inj_names_out": "Ethan Evans (P, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -248531,23 +248696,18 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.7129,
-"p_away": 0.2871,
+"p_home": 0.6624,
+"p_away": 0.3376,
 "pick": "SF",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
 "feature": "QB time to throw (Next Gen Stats)",
 "key": "d_ngs_ttt",
 "logit": 0.1978
-},
-{
-"feature": "Starters out/doubtful",
-"key": "d_inj_starters_out",
-"logit": 0.179
 },
 {
 "feature": "QB EPA per dropback (trailing ~400 dropbacks)",
@@ -248585,11 +248745,6 @@
 "logit": 0.0408
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0406
-},
-{
 "feature": "Yards after catch over expected (Next Gen Stats)",
 "key": "d_ngs_yacoe",
 "logit": 0.0403
@@ -248598,6 +248753,11 @@
 "feature": "QB completion % over expected",
 "key": "d_qb_cpoe",
 "logit": 0.0324
+},
+{
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.0259
 },
 {
 "feature": "Takeaways per game",
@@ -248610,19 +248770,14 @@
 "logit": 0.0245
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": -0.0232
+},
+{
 "feature": "Pass protection vs pass rush",
 "key": "d_pp_vs_rush",
 "logit": -0.0134
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0112
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": 0.0109
 },
 {
 "feature": "QB sack rate",
@@ -248645,9 +248800,19 @@
 "logit": -0.0071
 },
 {
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": 0.0069
+},
+{
 "feature": "Field-goal accuracy 40+ yds",
 "key": "d_fg_long_rate",
 "logit": -0.0044
+},
+{
+"feature": "Starters out/doubtful",
+"key": "d_inj_starters_out",
+"logit": -0.0036
 },
 {
 "feature": "Cold vs visiting dome team",
@@ -248711,9 +248876,9 @@
 "p_home": 0.7229,
 "p_away": 0.2771,
 "pick": "SF",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -248747,9 +248912,9 @@
 "p_home": 0.7229,
 "p_away": 0.2771,
 "pick": "SF",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -248797,12 +248962,12 @@
 "spread": {
 "pick": "SF",
 "line": -5.5,
-"odds": -115.0,
+"odds": -113.0,
 "odds_assumed": false,
 "p": 0.5518,
-"break_even": 0.5349,
-"edge": 0.0169,
-"ev_per_100": 3.2
+"break_even": 0.5305,
+"edge": 0.0213,
+"ev_per_100": 4.0
 },
 "alt": [
 {
@@ -248857,53 +249022,53 @@
 "total": {
 "pick": "Over",
 "line": 46.5,
-"proj": 48.4,
+"proj": 48.8,
 "odds": -115.0,
 "odds_assumed": false,
-"p": 0.5405,
+"p": 0.5511,
 "break_even": 0.5349,
-"edge": 0.0057,
-"ev_per_100": 1.1,
+"edge": 0.0162,
+"ev_per_100": 3.0,
 "range80": [
 33,
-66
+67
 ],
 "alt": [
 {
 "line": 36.5,
-"over": 0.8236,
-"fair_over": -467,
-"fair_under": 467
+"over": 0.8341,
+"fair_over": -503,
+"fair_under": 503
 },
 {
 "line": 39.5,
-"over": 0.7485,
-"fair_over": -298,
-"fair_under": 298
+"over": 0.7583,
+"fair_over": -314,
+"fair_under": 314
 },
 {
 "line": 43.5,
-"over": 0.6291,
-"fair_over": -170,
-"fair_under": 170
+"over": 0.6419,
+"fair_over": -179,
+"fair_under": 179
 },
 {
 "line": 49.5,
-"over": 0.4452,
-"fair_over": 125,
-"fair_under": -125
+"over": 0.4595,
+"fair_over": 118,
+"fair_under": -118
 },
 {
 "line": 53.5,
-"over": 0.3138,
-"fair_over": 219,
-"fair_under": -219
+"over": 0.3221,
+"fair_over": 210,
+"fair_under": -210
 },
 {
 "line": 56.5,
-"over": 0.253,
-"fair_over": 295,
-"fair_under": -295
+"over": 0.2613,
+"fair_over": 283,
+"fair_under": -283
 }
 ]
 }
@@ -248911,7 +249076,7 @@
 "ou": {
 "pick": "Over",
 "line": 46.5,
-"proj": 48.4
+"proj": 48.8
 }
 }
 },
@@ -249104,6 +249269,21 @@
 "ats_home": true,
 "ou_pick": "Under",
 "total_line": 49.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.5007,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.4039,
+"p_stats": 0.5007,
+"spread_line": -2.5,
+"ml_home": 121.0,
+"ats_team": "GB",
+"ats_home": true,
+"ou_pick": "Under",
+"total_line": 49.5
 }
 ],
 "frozen": {
@@ -249120,12 +249300,12 @@
 "surface": "grass",
 "div_game": 0,
 "early": {
-"p_home": 0.4919,
-"p_away": 0.5081,
-"pick": "BUF",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"p_home": 0.5269,
+"p_away": 0.4731,
+"pick": "GB",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -249137,6 +249317,11 @@
 "feature": "Takeaways per game",
 "key": "d_takeaways_per_game",
 "logit": 0.1136
+},
+{
+"feature": "Cold at kickoff (below 45\u00b0F)",
+"key": "wx_cold",
+"logit": 0.1015
 },
 {
 "feature": "Yards after catch over expected (Next Gen Stats)",
@@ -249164,24 +249349,19 @@
 "logit": 0.0831
 },
 {
-"feature": "Cold at kickoff (below 45\u00b0F)",
-"key": "wx_cold",
-"logit": 0.0796
-},
-{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": -0.0584
 },
 {
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.0519
+},
+{
 "feature": "Receiver separation (Next Gen Stats)",
 "key": "d_ngs_sep",
 "logit": -0.048
-},
-{
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": -0.0451
 },
 {
 "feature": "QB EPA per dropback (trailing ~400 dropbacks)",
@@ -249194,9 +249374,14 @@
 "logit": -0.0283
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0194
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0256
+},
+{
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": 0.0238
 },
 {
 "feature": "QB completion % over expected",
@@ -249222,11 +249407,6 @@
 "feature": "Rush yards over expected per carry (Next Gen Stats)",
 "key": "d_ngs_ryoe",
 "logit": -0.0108
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": 0.009
 },
 {
 "feature": "QB sack rate",
@@ -249278,12 +249458,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.4935,
-"p_away": 0.5065,
-"pick": "BUF",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"p_home": 0.5007,
+"p_away": 0.4993,
+"pick": "GB",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -249322,14 +249502,19 @@
 "logit": -0.0814
 },
 {
+"feature": "Cold at kickoff (below 45\u00b0F)",
+"key": "wx_cold",
+"logit": 0.0808
+},
+{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": -0.0658
 },
 {
-"feature": "Cold at kickoff (below 45\u00b0F)",
-"key": "wx_cold",
-"logit": 0.0634
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": -0.0592
 },
 {
 "feature": "Receiver separation (Next Gen Stats)",
@@ -249337,14 +249522,9 @@
 "logit": -0.0561
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": -0.0432
-},
-{
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0412
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.0478
 },
 {
 "feature": "QB EPA per dropback (trailing ~400 dropbacks)",
@@ -249357,9 +249537,14 @@
 "logit": -0.0245
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0179
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0245
+},
+{
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": 0.0226
 },
 {
 "feature": "Giveaways per game",
@@ -249380,11 +249565,6 @@
 "feature": "QB experience (dropbacks in window)",
 "key": "d_qb_db_hist",
 "logit": -0.012
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": 0.0085
 },
 {
 "feature": "Field-goal accuracy 40+ yds",
@@ -249455,22 +249635,22 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 31.633333333333336,
-"wind_mph": 2.566666666666667,
-"gust_mph": 6.3,
-"pop_pct": 2,
+"temp_f": 28.400000000000002,
+"wind_mph": 6.633333333333333,
+"gust_mph": 16.6,
+"pop_pct": 1,
 "valid_for": "2026-12-14T01:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
 "margin": -2.2,
-"total": 49.9,
-"home": 24,
-"away": 26,
-"adjusted": false
+"total": 49.2,
+"home": 27,
+"away": 28,
+"adjusted": true
 },
 "market": {
 "home_moneyline": 121.0,
@@ -249478,7 +249658,7 @@
 "p_home_devig": 0.4347,
 "spread_line": -2.5,
 "total_line": 49.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": -1.5,
@@ -249575,6 +249755,78 @@
 "team": "BUF",
 "name": "T.J. Sanders",
 "pos": "DT",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "BUF",
+"name": "Dorian Strong",
+"pos": "CB",
+"status": "Out",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": false
+},
+{
+"team": "BUF",
+"name": "Terrel Bernard",
+"pos": "LB",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "GB",
+"name": "Lukas Van Ness",
+"pos": "DE",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "GB",
+"name": "Skyy Moore",
+"pos": "WR",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "GB",
+"name": "Micah Parsons",
+"pos": "DE",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "GB",
+"name": "Josh Jacobs",
+"pos": "RB",
+"status": "Questionable",
+"prev": "Cleared",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "GB",
+"name": "Kevin Zeitler",
+"pos": "G",
+"status": "Cleared",
+"prev": "Questionable",
+"seen": "2026-12-10T01:43:10+00:00",
+"starter": true
+},
+{
+"team": "BUF",
+"name": "T.J. Sanders",
+"pos": "DT",
 "status": "Questionable",
 "prev": "Out",
 "seen": "2026-12-08T22:35:42+00:00",
@@ -249606,78 +249858,6 @@
 "prev": "Cleared",
 "seen": "2026-12-08T00:42:55+00:00",
 "starter": false
-},
-{
-"team": "BUF",
-"name": "Terrel Bernard",
-"pos": "LB",
-"status": "Questionable",
-"prev": null,
-"seen": "2026-12-07T02:37:03+00:00",
-"starter": true
-},
-{
-"team": "BUF",
-"name": "Christian Benford",
-"pos": "CB",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": true
-},
-{
-"team": "BUF",
-"name": "T.J. Sanders",
-"pos": "DT",
-"status": "Out",
-"prev": "Questionable",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": true
-},
-{
-"team": "BUF",
-"name": "Mike Danna",
-"pos": "DE",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "BUF",
-"name": "Jude Bowry",
-"pos": "OT",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "BUF",
-"name": "Jalon Kilgore",
-"pos": "S",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "BUF",
-"name": "Keon Coleman",
-"pos": "WR",
-"status": "Out",
-"prev": "Cleared",
-"seen": "2026-12-06T20:33:03+00:00",
-"starter": false
-},
-{
-"team": "GB",
-"name": "Lukas Van Ness",
-"pos": "DE",
-"status": "Cleared",
-"prev": "Questionable",
-"seen": "2026-12-06T19:29:55+00:00",
-"starter": true
 }
 ],
 "baseline_only": false
@@ -249731,8 +249911,8 @@
 "ngs_yacoe": 1.101104734868544,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 1.0,
-"inj_names_out": "Jonathan Ford (DT, injured reserve)",
+"inj_starters_q": 4.0,
+"inj_names_out": "",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
 "av_off_q": 0.0,
@@ -249788,7 +249968,7 @@
 "ngs_yacoe": 0.521171486400122,
 "inj_available": 1.0,
 "inj_starters_out": 0.0,
-"inj_starters_q": 3.0,
+"inj_starters_q": 1.0,
 "inj_names_out": "Joshua Palmer (WR, injured reserve)",
 "av_off_out": 0.0,
 "av_def_out": 0.0,
@@ -249798,12 +249978,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.4935,
-"p_away": 0.5065,
-"pick": "BUF",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"p_home": 0.5007,
+"p_away": 0.4993,
+"pick": "GB",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -249842,14 +250022,19 @@
 "logit": -0.0814
 },
 {
+"feature": "Cold at kickoff (below 45\u00b0F)",
+"key": "wx_cold",
+"logit": 0.0808
+},
+{
 "feature": "Passing offense vs pass defense",
 "key": "d_pass_vs_passdef",
 "logit": -0.0658
 },
 {
-"feature": "Cold at kickoff (below 45\u00b0F)",
-"key": "wx_cold",
-"logit": 0.0634
+"feature": "Starters questionable",
+"key": "d_inj_starters_q",
+"logit": -0.0592
 },
 {
 "feature": "Receiver separation (Next Gen Stats)",
@@ -249857,14 +250042,9 @@
 "logit": -0.0561
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": -0.0432
-},
-{
-"feature": "Starters questionable",
-"key": "d_inj_starters_q",
-"logit": 0.0412
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.0478
 },
 {
 "feature": "QB EPA per dropback (trailing ~400 dropbacks)",
@@ -249877,9 +250057,14 @@
 "logit": -0.0245
 },
 {
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0179
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.0245
+},
+{
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": 0.0226
 },
 {
 "feature": "Giveaways per game",
@@ -249900,11 +250085,6 @@
 "feature": "QB experience (dropbacks in window)",
 "key": "d_qb_db_hist",
 "logit": -0.012
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": 0.0085
 },
 {
 "feature": "Field-goal accuracy 40+ yds",
@@ -249978,9 +250158,9 @@
 "p_home": 0.4039,
 "p_away": 0.5961,
 "pick": "BUF",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -250014,9 +250194,9 @@
 "p_home": 0.4039,
 "p_away": 0.5961,
 "pick": "BUF",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
@@ -250124,53 +250304,53 @@
 "total": {
 "pick": "Under",
 "line": 49.5,
-"proj": 49.9,
+"proj": 49.2,
 "odds": -106.0,
 "odds_assumed": false,
-"p": 0.5083,
+"p": 0.5293,
 "break_even": 0.5146,
-"edge": -0.0063,
-"ev_per_100": -1.2,
+"edge": 0.0147,
+"ev_per_100": 2.9,
 "range80": [
-34,
-68
+33,
+67
 ],
 "alt": [
 {
 "line": 39.5,
-"over": 0.7875,
-"fair_over": -371,
-"fair_under": 371
+"over": 0.768,
+"fair_over": -331,
+"fair_under": 331
 },
 {
 "line": 42.5,
-"over": 0.7042,
-"fair_over": -238,
-"fair_under": 238
+"over": 0.6779,
+"fair_over": -210,
+"fair_under": 210
 },
 {
 "line": 46.5,
-"over": 0.5788,
-"fair_over": -137,
-"fair_under": 137
+"over": 0.5638,
+"fair_over": -129,
+"fair_under": 129
 },
 {
 "line": 52.5,
-"over": 0.3964,
-"fair_over": 152,
-"fair_under": -152
+"over": 0.3701,
+"fair_over": 170,
+"fair_under": -170
 },
 {
 "line": 56.5,
-"over": 0.2815,
-"fair_over": 255,
-"fair_under": -255
+"over": 0.2703,
+"fair_over": 270,
+"fair_under": -270
 },
 {
 "line": 59.5,
-"over": 0.2237,
-"fair_over": 347,
-"fair_under": -347
+"over": 0.2125,
+"fair_over": 371,
+"fair_under": -371
 }
 ]
 }
@@ -250178,7 +250358,7 @@
 "ou": {
 "pick": "Under",
 "line": 49.5,
-"proj": 49.9
+"proj": 49.2
 }
 }
 },
@@ -250371,6 +250551,21 @@
 "ats_home": true,
 "ou_pick": "Over",
 "total_line": 39.5
+},
+{
+"at": "2026-12-10T01:43:32+00:00",
+"type": "updated",
+"p_home": 0.6795,
+"model_version": "v2.0.0",
+"weather_status": "forecast",
+"p_crunch": 0.7035,
+"p_stats": 0.6795,
+"spread_line": 6.5,
+"ml_home": -299.0,
+"ats_team": "JAX",
+"ats_home": true,
+"ou_pick": "Over",
+"total_line": 38.5
 }
 ],
 "frozen": {
@@ -250387,12 +250582,12 @@
 "surface": "grass",
 "div_game": 0,
 "early": {
-"p_home": 0.6899,
-"p_away": 0.3101,
+"p_home": 0.6975,
+"p_away": 0.3025,
 "pick": "JAX",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "cutoff": "Tuesday of game week; uses games through 2026-12-07",
 "factors": [
 {
@@ -250416,6 +250611,11 @@
 "logit": 0.1066
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.105
+},
+{
 "feature": "Opponent-adjusted offensive EPA/play",
 "key": "d_adj_off_off_epa",
 "logit": 0.0975
@@ -250431,24 +250631,19 @@
 "logit": 0.0697
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0621
-},
-{
 "feature": "Field-goal accuracy",
 "key": "d_fg_rate",
 "logit": -0.0408
 },
 {
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0391
+},
+{
 "feature": "Special-teams EPA/game",
 "key": "d_st_epa_per_game",
 "logit": 0.0325
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0306
 },
 {
 "feature": "Giveaways per game",
@@ -250503,7 +250698,7 @@
 {
 "feature": "Wind \u00d7 pass-leaning offense",
 "key": "wx_wind_x_passlean",
-"logit": 0.0036
+"logit": 0.0049
 },
 {
 "feature": "Cold vs visiting dome team",
@@ -250545,12 +250740,12 @@
 "missing_inputs": []
 },
 "updated": {
-"p_home": 0.6721,
-"p_away": 0.3279,
+"p_home": 0.6795,
+"p_away": 0.3205,
 "pick": "JAX",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -250579,6 +250774,11 @@
 "logit": 0.1004
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.1004
+},
+{
 "feature": "Starters questionable",
 "key": "d_inj_starters_q",
 "logit": -0.0792
@@ -250594,24 +250794,19 @@
 "logit": 0.0611
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0594
-},
-{
 "feature": "Field-goal accuracy",
 "key": "d_fg_rate",
 "logit": -0.043
 },
 {
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0372
+},
+{
 "feature": "Special-teams EPA/game",
 "key": "d_st_epa_per_game",
 "logit": 0.0303
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0291
 },
 {
 "feature": "Giveaways per game",
@@ -250654,6 +250849,11 @@
 "logit": 0.0077
 },
 {
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.0045
+},
+{
 "feature": "Starters out/doubtful",
 "key": "d_inj_starters_out",
 "logit": -0.0036
@@ -250662,11 +250862,6 @@
 "feature": "Penalties per game",
 "key": "d_pen_per_game",
 "logit": -0.0033
-},
-{
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0033
 },
 {
 "feature": "Cold vs visiting dome team",
@@ -250722,46 +250917,46 @@
 },
 "weather": {
 "status": "forecast",
-"temp_f": 66.10000000000001,
-"wind_mph": 8.733333333333334,
-"gust_mph": 30.9,
-"pop_pct": 40,
+"temp_f": 67.26666666666667,
+"wind_mph": 11.200000000000001,
+"gust_mph": 29.8,
+"pop_pct": 39,
 "valid_for": "2026-12-15T01:00Z",
 "forecast_created": null,
-"fetched_at": "2026-12-08T22:35:37+00:00",
+"fetched_at": "2026-12-10T01:43:05+00:00",
 "source": "open-meteo",
 "retractable": false
 },
 "score": {
 "margin": 6.9,
-"total": 40.8,
-"home": 24,
-"away": 17,
+"total": 39.6,
+"home": 23,
+"away": 16,
 "adjusted": false
 },
 "market": {
-"home_moneyline": -300.0,
-"away_moneyline": 245.0,
-"p_home_devig": 0.7213,
+"home_moneyline": -299.0,
+"away_moneyline": 244.0,
+"p_home_devig": 0.7205,
 "spread_line": 6.5,
-"total_line": 39.5,
-"source": "ESPN (Draft Kings) at 2026-12-08T22:35:42+00:00"
+"total_line": 38.5,
+"source": "ESPN (Draft Kings) at 2026-12-10T01:43:10+00:00"
 },
 "line": {
 "open_spread_home": -3.0,
 "cur_spread_home": -6.5,
 "open_p_home": 0.5996,
-"cur_p_home": 0.7213,
+"cur_p_home": 0.7205,
 "open_ml": [
 -166.0,
 140.0
 ],
 "cur_ml": [
--300.0,
-245.0
+-299.0,
+244.0
 ],
 "total_open": 44.5,
-"total": 39.5,
+"total": 38.5,
 "provider": "Draft Kings",
 "flags": [
 "Spread moved 3.5 pts toward JAX",
@@ -250830,6 +251025,14 @@
 "ml_home": -300.0,
 "ml_away": 245.0,
 "total": 39.5,
+"provider": "Draft Kings"
+},
+{
+"t": "2026-12-10T01:43:10+00:00",
+"spread_home": -6.5,
+"ml_home": -299.0,
+"ml_away": 244.0,
+"total": 38.5,
 "provider": "Draft Kings"
 }
 ],
@@ -251064,12 +251267,12 @@
 },
 "qb_flags": [],
 "stats": {
-"p_home": 0.6721,
-"p_away": 0.3279,
+"p_home": 0.6795,
+"p_away": 0.3205,
 "pick": "JAX",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-updated",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1788,
 "factors": [
 {
@@ -251098,6 +251301,11 @@
 "logit": 0.1004
 },
 {
+"feature": "Wind at kickoff",
+"key": "wx_wind",
+"logit": 0.1004
+},
+{
 "feature": "Starters questionable",
 "key": "d_inj_starters_q",
 "logit": -0.0792
@@ -251113,24 +251321,19 @@
 "logit": 0.0611
 },
 {
-"feature": "Wind at kickoff",
-"key": "wx_wind",
-"logit": 0.0594
-},
-{
 "feature": "Field-goal accuracy",
 "key": "d_fg_rate",
 "logit": -0.043
 },
 {
+"feature": "Wind \u00d7 long field-goal edge",
+"key": "wx_wind_x_fg",
+"logit": -0.0372
+},
+{
 "feature": "Special-teams EPA/game",
 "key": "d_st_epa_per_game",
 "logit": 0.0303
-},
-{
-"feature": "Wind \u00d7 long field-goal edge",
-"key": "wx_wind_x_fg",
-"logit": -0.0291
 },
 {
 "feature": "Giveaways per game",
@@ -251173,6 +251376,11 @@
 "logit": 0.0077
 },
 {
+"feature": "Wind \u00d7 pass-leaning offense",
+"key": "wx_wind_x_passlean",
+"logit": 0.0045
+},
+{
 "feature": "Starters out/doubtful",
 "key": "d_inj_starters_out",
 "logit": -0.0036
@@ -251181,11 +251389,6 @@
 "feature": "Penalties per game",
 "key": "d_pen_per_game",
 "logit": -0.0033
-},
-{
-"feature": "Wind \u00d7 pass-leaning offense",
-"key": "wx_wind_x_passlean",
-"logit": 0.0033
 },
 {
 "feature": "Cold vs visiting dome team",
@@ -251241,18 +251444,18 @@
 },
 "stats_type": "updated",
 "crunch": {
-"p_home": 0.704,
-"p_away": 0.296,
+"p_home": 0.7035,
+"p_away": 0.2965,
 "pick": "JAX",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": 0.4063
+"logit": 0.4042
 },
 {
 "feature": "Betting market point spread",
@@ -251277,18 +251480,18 @@
 ]
 },
 "latest": {
-"p_home": 0.704,
-"p_away": 0.296,
+"p_home": 0.7035,
+"p_away": 0.2965,
 "pick": "JAX",
-"predicted_at": "2026-12-08T22:36:01+00:00",
+"predicted_at": "2026-12-10T01:43:32+00:00",
 "model_version": "v2.0.0-crunch",
-"input_hash": "5f9fd0ddec7a3c17",
+"input_hash": "37288c26ef31cc04",
 "intercept_logit": 0.1765,
 "factors": [
 {
 "feature": "Betting market win probability (moneyline)",
 "key": "mkt_logit",
-"logit": 0.4063
+"logit": 0.4042
 },
 {
 "feature": "Betting market point spread",
@@ -251321,10 +251524,10 @@
 "value": {
 "moneyline": {
 "pick": "JAX",
-"odds": -300.0,
-"p": 0.704,
-"break_even": 0.75,
-"edge": -0.046,
+"odds": -299.0,
+"p": 0.7035,
+"break_even": 0.7494,
+"edge": -0.0459,
 "ev_per_100": -6.1
 },
 "spread": {
@@ -251389,62 +251592,62 @@
 ],
 "total": {
 "pick": "Over",
-"line": 39.5,
-"proj": 40.8,
-"odds": -117.0,
+"line": 38.5,
+"proj": 39.6,
+"odds": -109.0,
 "odds_assumed": false,
-"p": 0.5195,
-"break_even": 0.5392,
-"edge": -0.0197,
-"ev_per_100": -3.6,
+"p": 0.5143,
+"break_even": 0.5215,
+"edge": -0.0073,
+"ev_per_100": -1.4,
 "range80": [
-25,
-59
+24,
+58
 ],
 "alt": [
 {
-"line": 29.5,
-"over": 0.8063,
-"fair_over": -416,
-"fair_under": 416
+"line": 28.5,
+"over": 0.8003,
+"fair_over": -401,
+"fair_under": 401
 },
 {
-"line": 32.5,
-"over": 0.7365,
-"fair_over": -279,
-"fair_under": 279
+"line": 31.5,
+"over": 0.7297,
+"fair_over": -270,
+"fair_under": 270
 },
 {
-"line": 36.5,
-"over": 0.6096,
-"fair_over": -156,
-"fair_under": 156
+"line": 35.5,
+"over": 0.6021,
+"fair_over": -151,
+"fair_under": 151
 },
 {
-"line": 42.5,
-"over": 0.4234,
-"fair_over": 136,
-"fair_under": -136
+"line": 41.5,
+"over": 0.4159,
+"fair_over": 140,
+"fair_under": -140
 },
 {
-"line": 46.5,
-"over": 0.3018,
-"fair_over": 231,
-"fair_under": -231
+"line": 45.5,
+"over": 0.2995,
+"fair_over": 234,
+"fair_under": -234
 },
 {
-"line": 49.5,
-"over": 0.2395,
-"fair_over": 318,
-"fair_under": -318
+"line": 48.5,
+"over": 0.235,
+"fair_over": 326,
+"fair_under": -326
 }
 ]
 }
 },
 "ou": {
 "pick": "Over",
-"line": 39.5,
-"proj": 40.8
+"line": 38.5,
+"proj": 39.6
 }
 }
 }
